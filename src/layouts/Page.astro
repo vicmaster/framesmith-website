@@ -48,19 +48,14 @@ const picture = new URL('/share.png', Astro.site).href;
         <meta name="robots" content="noindex" />
       )
     }
-    {
-      analytics.websiteId && (
-        <script
-          is:inline
-          defer
-          src={analytics.script}
-          data-website-id={analytics.websiteId}
-          data-domains="framesmith.dev"
-          data-exclude-search="true"
-          data-exclude-hash="true"
-        />
-      )
-    }
+    <script
+      is:inline
+      defer
+      src={analytics.script}
+      data-website-id={analytics.websiteId}
+      data-domains="framesmith.dev"
+      data-exclude-search="true"
+      data-exclude-hash="true"></script>
   </head>
   <body>
     <TopBar />

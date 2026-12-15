@@ -1,6 +1,5 @@
 // Umami counts visits and clicks without cookies. The ID is public: every page that uses it shows it.
-// Until it is set, the page loads no analytics at all.
 export const analytics = {
-  websiteId: '',
+  websiteId: 'b47d5f84-1a23-4137-b817-f15494d52a54',
   script: 'https://cloud.umami.is/script.js',
 };
