@@ -275,7 +275,7 @@
             "name": "Steel table with square holes and scratches",
             "objectFit": "cover",
             "position": "absolute",
-            "src": "asset:d60f8ad2c2bf56c9.webp",
+            "src": "asset:2f327099fbe828ce.webp",
             "type": "image",
             "width": "100%",
             "x": 0,
@@ -391,7 +391,7 @@
                     "maxWidth": 330,
                     "name": "A smith's tongs gripping the end of the hot bar",
                     "position": "absolute",
-                    "src": "asset:a5d4c9d42fd57fba.webp",
+                    "src": "asset:40422f4518c6a715.webp",
                     "type": "image",
                     "width": 330,
                     "x": 466,
@@ -512,7 +512,7 @@
                   {
                     "id": "0VrVby9bJ7",
                     "name": "Tandem, a shared grocery list: the top is the finished red screen, the bottom is still its chalk drawing on steel, with a hot orange edge between them and a steel rule alongside",
-                    "src": "asset:06acf6129763165b.webp",
+                    "src": "asset:1780ce53b980eb3f.webp",
                     "type": "image",
                     "width": "100%"
                   },
@@ -586,7 +586,7 @@
             "name": "Steel table",
             "objectFit": "cover",
             "position": "absolute",
-            "src": "asset:5138521e8503a46d.webp",
+            "src": "asset:a064e88a3da3d26c.webp",
             "type": "image",
             "width": "100%",
             "x": 0,
@@ -652,7 +652,7 @@
             "name": "Steel table",
             "objectFit": "cover",
             "position": "absolute",
-            "src": "asset:a2627584d36595b4.webp",
+            "src": "asset:985c3f45570f0327.webp",
             "type": "image",
             "width": "100%",
             "x": 0,
@@ -703,7 +703,12 @@
                     "layout": "horizontal",
                     "minHeight": null,
                     "name": "Step 1 heading",
-                    "padding": null,
+                    "padding": [
+                      "$space-sm",
+                      0,
+                      0,
+                      0
+                    ],
                     "type": "frame",
                     "width": "100%"
                   },
@@ -757,7 +762,12 @@
                     "layout": "horizontal",
                     "minHeight": null,
                     "name": "Step 2 heading",
-                    "padding": null,
+                    "padding": [
+                      "$space-sm",
+                      0,
+                      0,
+                      0
+                    ],
                     "type": "frame",
                     "width": "100%"
                   },
@@ -811,7 +821,12 @@
                     "layout": "horizontal",
                     "minHeight": null,
                     "name": "Step 3 heading",
-                    "padding": null,
+                    "padding": [
+                      "$space-sm",
+                      0,
+                      0,
+                      0
+                    ],
                     "type": "frame",
                     "width": "100%"
                   },
@@ -837,7 +852,7 @@
                     "id": "42-fLsavlI",
                     "maxWidth": 320,
                     "name": "The label half chalk and half finished, with a hot orange edge between",
-                    "src": "asset:0e3120b45efccb6b.webp",
+                    "src": "asset:dae688bba4f0df77.webp",
                     "type": "image",
                     "width": "100%"
                   },
@@ -865,7 +880,12 @@
                     "layout": "horizontal",
                     "minHeight": null,
                     "name": "Step 4 heading",
-                    "padding": null,
+                    "padding": [
+                      "$space-sm",
+                      0,
+                      0,
+                      0
+                    ],
                     "type": "frame",
                     "width": "100%"
                   },
@@ -919,7 +939,12 @@
                     "layout": "horizontal",
                     "minHeight": null,
                     "name": "Step 5 heading",
-                    "padding": null,
+                    "padding": [
+                      "$space-sm",
+                      0,
+                      0,
+                      0
+                    ],
                     "type": "frame",
                     "width": "100%"
                   },
@@ -973,7 +998,7 @@
             "name": "Steel table",
             "objectFit": "cover",
             "position": "absolute",
-            "src": "asset:bf01cb89a5a1e78f.webp",
+            "src": "asset:66e939a5c07b1f44.webp",
             "type": "image",
             "width": "100%",
             "x": 0,
@@ -1226,7 +1251,7 @@
             "name": "Steel table",
             "objectFit": "cover",
             "position": "absolute",
-            "src": "asset:a2627584d36595b4.webp",
+            "src": "asset:985c3f45570f0327.webp",
             "type": "image",
             "width": "100%",
             "x": 0,
@@ -1237,7 +1262,7 @@
             "maxWidth": 760,
             "name": "framesmith's viewer reviewing this very page: a comment is pinned to the headline; the lower edge is still in chalk",
             "position": "relative",
-            "src": "asset:1630de624c49c048.webp",
+            "src": "asset:b438192612aa22d3.webp",
             "type": "image",
             "width": "100%"
           },
@@ -1299,7 +1324,7 @@
             "name": "Steel table",
             "objectFit": "cover",
             "position": "absolute",
-            "src": "asset:5138521e8503a46d.webp",
+            "src": "asset:a064e88a3da3d26c.webp",
             "type": "image",
             "width": "100%",
             "x": 0,
@@ -1471,7 +1496,7 @@
             "name": "Steel table",
             "objectFit": "cover",
             "position": "absolute",
-            "src": "asset:a2627584d36595b4.webp",
+            "src": "asset:985c3f45570f0327.webp",
             "type": "image",
             "width": "100%",
             "x": 0,
@@ -1651,7 +1676,7 @@
                 "id": "8AwUC4mxk2",
                 "maxWidth": "100%",
                 "name": "The next screen, a support dashboard, drawn in dark chalk and waiting to be made",
-                "src": "asset:0a4a3cce6fca54b1.webp",
+                "src": "asset:2e1283ff948b79fb.webp",
                 "type": "image",
                 "width": 440
               }
@@ -1693,7 +1718,7 @@
             "maxWidth": 330,
             "name": "Tongs holding the hot plate",
             "position": "absolute",
-            "src": "asset:a5d4c9d42fd57fba.webp",
+            "src": "asset:40422f4518c6a715.webp",
             "type": "image",
             "width": 330,
             "x": 1234,

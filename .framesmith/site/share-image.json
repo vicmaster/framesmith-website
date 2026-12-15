@@ -52,8 +52,37 @@
     }
   ],
   "id": "fERtYPBfCI",
-  "lastModified": "2026-12-15T14:41:23.540Z",
+  "lastModified": "2026-12-15T15:09:09.374Z",
   "metadata": {
+    "critique": {
+      "at": "2026-12-15T15:09:09.373Z",
+      "model": "gpt-6.1-terra",
+      "needsRevision": false,
+      "overall": 92,
+      "provider": "codex",
+      "rubric": {
+        "execution": {
+          "rationale": "The left edges and type spacing are consistent, though the caliper overlaps the command banner and the phone is cropped at the bottom.",
+          "score": 4
+        },
+        "hierarchy": {
+          "rationale": "The oversized headline leads the eye, followed by the orange install command and the phone preview.",
+          "score": 5
+        },
+        "restraint": {
+          "rationale": "A limited charcoal, white and orange palette keeps the industrial textures and illustrated tools from feeling excessive.",
+          "score": 4
+        },
+        "specificity": {
+          "rationale": "The framesmith wordmark, install command, ruler, caliper and partially sketched phone screen support a distinct design-tool message.",
+          "score": 5
+        },
+        "variety": {
+          "rationale": "The asymmetrical text-and-phone composition combines large typography, a rectangular command banner and measurement graphics.",
+          "score": 5
+        }
+      }
+    },
     "directionReview": {
       "answers": [
         {
@@ -65,7 +94,7 @@
             "a7zOaGzscY"
           ],
           "id": "first-screen",
-          "note": "Independent reviewer: all four elements are there, and the headline and command are big enough to survive a small preview.",
+          "note": "Independent reader: all four parts are there and readable.",
           "pass": true
         },
         {
@@ -73,7 +102,7 @@
             "a7zOaGzscY"
           ],
           "id": "signature",
-          "note": "The half-finished phone with the rule beside it is the strongest element.",
+          "note": "The half-finished phone is the strongest picture, with a clean orange edge, though it is drawn below life size.",
           "pass": true
         },
         {
@@ -85,18 +114,18 @@
             "a7zOaGzscY"
           ],
           "id": "world",
-          "note": "Rule, tongs, hot bar, holes and chalk all fit in one frame.",
+          "note": "A narrow pass: the same cues and the same blackboard doubt as the home page.",
           "pass": true
         },
         {
           "id": "refused",
-          "note": "The red phone, the steel tools and the solid bar keep it well clear.",
+          "note": "No glow and no terminal window.",
           "pass": true
         }
       ],
-      "at": "2026-12-15T14:41:23.540Z",
+      "at": "2026-12-15T15:08:15.120Z",
       "chosen": 0,
-      "hash": "sha256r:c76ef99be0876c24",
+      "hash": "sha256r:829238fda3c7f728",
       "seed": "691c13975a85196a"
     },
     "surface": {
@@ -113,7 +142,7 @@
         "id": "bYp5prHTRz",
         "name": "Steel table",
         "position": "absolute",
-        "src": "asset:4fc34e8ec62a5bbe.webp",
+        "src": "asset:58ac435f8309d1f5.webp",
         "type": "image",
         "width": 1200,
         "x": 0,
@@ -210,7 +239,7 @@
                 "maxWidth": 330,
                 "name": "A smith's tongs gripping the hot bar",
                 "position": "absolute",
-                "src": "asset:a5d4c9d42fd57fba.webp",
+                "src": "asset:40422f4518c6a715.webp",
                 "type": "image",
                 "width": 330,
                 "x": 418,
@@ -241,9 +270,9 @@
         "id": "a7zOaGzscY",
         "name": "Tandem's screen beside a steel rule, finished at the top and still a chalk drawing below a hot orange edge",
         "position": "relative",
-        "src": "asset:06acf6129763165b.webp",
+        "src": "asset:1780ce53b980eb3f.webp",
         "type": "image",
-        "width": 344
+        "width": 328
       }
     ],
     "fill": "$bg-primary",

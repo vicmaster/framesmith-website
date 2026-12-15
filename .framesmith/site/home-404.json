@@ -233,8 +233,37 @@
     }
   ],
   "id": "Vz_CrZB-Be",
-  "lastModified": "2026-12-15T14:41:49.065Z",
+  "lastModified": "2026-12-15T15:08:56.438Z",
   "metadata": {
+    "critique": {
+      "at": "2026-12-15T15:08:56.438Z",
+      "model": "gpt-6.1-terra",
+      "needsRevision": false,
+      "overall": 92,
+      "provider": "codex",
+      "rubric": {
+        "execution": {
+          "rationale": "The header, left-aligned content, and footer share a consistent grid, though the wrench graphic crowds the primary button and the illustration is somewhat faint.",
+          "score": 4
+        },
+        "hierarchy": {
+          "rationale": "The oversized error message leads naturally to the explanatory copy and orange home-page button, with the illustration providing a clear secondary focus.",
+          "score": 5
+        },
+        "restraint": {
+          "rationale": "A limited charcoal, off-white, and orange palette keeps the textured treatment controlled, although the background scuffs add some visual noise.",
+          "score": 4
+        },
+        "specificity": {
+          "rationale": "The distressed typography, ruler, wrench, and sketched interface give this missing-page screen a distinctive workshop character.",
+          "score": 5
+        },
+        "variety": {
+          "rationale": "The asymmetric text-and-illustration composition, oversized type, and industrial details create a varied layout without relying on repeated cards.",
+          "score": 5
+        }
+      }
+    },
     "provenance": {
       "at": "2026-12-15T14:12:53.244Z",
       "axes": {
@@ -274,7 +303,7 @@
             "id": "7B6slNEWea",
             "name": "Steel table",
             "position": "absolute",
-            "src": "asset:d60f8ad2c2bf56c9.webp",
+            "src": "asset:2f327099fbe828ce.webp",
             "type": "image",
             "width": "100%",
             "x": 0,
@@ -291,7 +320,6 @@
                     "fontWeight": 600,
                     "id": "HylKaEKkHz",
                     "letterSpacing": -1,
-                    "textAlign": "left",
                     "type": "text"
                   },
                   {
@@ -308,7 +336,6 @@
                 ],
                 "id": "36AVW6LuH9",
                 "layout": "vertical",
-                "name": "Chalk headline",
                 "position": "relative",
                 "type": "frame"
               },
@@ -319,20 +346,46 @@
                 "id": "HSmpkORquz",
                 "lineHeight": 1.45,
                 "maxWidth": 400,
-                "textAlign": "left",
                 "type": "text"
               },
               {
-                "alignItems": "center",
+                "alignItems": "start",
                 "children": [
                   {
-                    "color": "$text-on-hot",
-                    "cornerRadius": "$radius-sm",
-                    "fill": "$accent",
-                    "id": "ezfFAeIElB",
-                    "label": "Go to the home page",
-                    "size": "lg",
-                    "type": "button"
+                    "alignItems": "start",
+                    "children": [
+                      {
+                        "color": "$text-on-hot",
+                        "cornerRadius": "$radius-sm",
+                        "fill": "$accent",
+                        "id": "ezfFAeIElB",
+                        "label": "Go to the home page",
+                        "size": "lg",
+                        "type": "button"
+                      },
+                      {
+                        "height": 80,
+                        "id": "8uDq4L03N-",
+                        "maxWidth": 200,
+                        "name": "A smith's tongs gripping the orange button",
+                        "position": "absolute",
+                        "src": "asset:40422f4518c6a715.webp",
+                        "type": "image",
+                        "width": 200,
+                        "x": 167,
+                        "y": 2
+                      }
+                    ],
+                    "id": "HMU7DMV2DE",
+                    "layout": "vertical",
+                    "name": "Hot button in the tongs",
+                    "padding": [
+                      "$space-md",
+                      0
+                    ],
+                    "position": "relative",
+                    "type": "frame",
+                    "width": "100%"
                   },
                   {
                     "color": "$text-primary",
@@ -344,30 +397,24 @@
                     "type": "link"
                   }
                 ],
-                "gap": "$space-lg",
+                "gap": "$space-sm",
                 "id": "cNgz29lL0k",
-                "layout": "horizontal",
-                "name": "Ways out",
-                "type": "frame",
-                "width": "100%",
-                "wrap": true
+                "layout": "vertical",
+                "type": "frame"
               }
             ],
             "gap": "$space-lg",
             "id": "a7bpqBFj1F",
             "layout": "vertical",
-            "name": "Words",
             "position": "relative",
-            "type": "frame",
-            "width": "100%"
+            "type": "frame"
           },
           {
             "id": "g1n1ir-HoZ",
             "name": "A chalk drawing of a page beside a steel rule, smeared where someone has wiped it off the steel",
             "position": "relative",
-            "src": "asset:3b43364a31239a55.webp",
-            "type": "image",
-            "width": "100%"
+            "src": "asset:8fc2c499418e1f72.webp",
+            "type": "image"
           }
         ],
         "fill": "$bg-primary",
