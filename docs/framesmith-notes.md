@@ -109,7 +109,7 @@ A frame with a `minHeight` that exactly fits two lines of a condensed face is re
 
 **Here:** we removed the `minHeight`.
 
-### 15. 100/100 comes before the design is any good
+### 15. The score and the verdict can disagree
 
 The home page scored 100 with a clean stress run while a blind review of the same page failed two of the four direction questions. The directive does say `NOT READY`, but the score is what you see first.
 
@@ -117,7 +117,7 @@ The home page scored 100 with a clean stress run while a blind review of the sam
 
 `canvas_evaluate` warns when under 30% of values use tokens. It counts every string value, so `layout: "vertical"`, `position: "absolute"` and an image's `src` count as values that should be tokens, while `padding: ["$space-md", "$space-lg"]` doesn't count at all. On a small canvas with a few pictures, a correct design gets a blocking warning.
 
-**Here:** we removed optional layout properties from the share image until it passed. Nothing about the design got better.
+**Here:** we removed optional layout properties from the share image until it passed. The design itself didn't change.
 
 ### 17. The viewer doesn't show the repo you start it in
 
