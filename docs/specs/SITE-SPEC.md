@@ -269,7 +269,7 @@ All of these targets are judgement. They are reviewed after four weeks of real d
 - Fonts from the direction, self-hosted.
 - `.nvmrc` pins Node 24, which meets Astro's minimum (22.23.4) and matches Cloudflare's build image.
 
-**Hosting.** `wrangler.jsonc` describes a Worker with only static assets: `assets.directory` is `./dist` and `not_found_handling` is `404-page`. Cloudflare's Workers Builds is connected to this repo only. It runs `npm run build`, then `npx wrangler deploy` on master and `npx wrangler preview` on other branches. `public/_headers` holds the `noindex` rule for workers.dev, long caching for hashed files, and basic security headers.
+**Hosting.** `wrangler.jsonc` describes a Worker with only static assets: `assets.directory` is `./dist` and `not_found_handling` is `404-page`. An empty `previews` block turns PR previews on. Cloudflare's Workers Builds is connected to this repo only. It runs `npm run build`, then `npx wrangler deploy` on master and `npx wrangler preview` on other branches. `public/_headers` holds the `noindex` rule for workers.dev, long caching for hashed files, and basic security headers.
 
 **CI.** `.github/workflows/ci.yml`, with framesmith pinned to 2.9.0 for `verify` and `check-drift`.
 
@@ -321,6 +321,6 @@ The links from the framesmith repo to the site (its `homepage` fields, `server.j
 - **There are no quiet weeks.** framesmith shipped three versions in the week of 2026-12-07. The verdict waits for two quiet weeks, and the copy rate doesn't depend on releases.
 - **Downloads rise for another reason.** A post or a directory listing also moves them. Umami's referrers and the notes column in `docs/metrics.md` show what else happened that week.
 - **The domain changes before the certificate is ready.** Browsers open .dev addresses only over HTTPS, so the site is unreachable until Cloudflare issues one. Nothing links to framesmith.dev before step 6.
-- **Previews don't work for a Worker with no script.** Cloudflare documents Workers with only static assets, and previews, but not the two together, and it doesn't say that previews cover a private repo on the free plan. Slice B tests this first, before anything else is built. If a script is what's missing, it adds a minimal one that only serves the files, and sets the `noindex` header there.
+- **Previews don't work for a Worker with no script.** Settled on 2026-12-15: they do, with a private repo. `wrangler preview` only needs a `previews` block in `wrangler.jsonc`, which can be empty.
 - **Going public exposes something.** The audit covers history, PRs and comments, not only the current files. If it finds a secret, the secret is revoked first. Rewriting history needs Victor's approval.
 - **The canvas link is broken before launch.** The file is private until step 3. The link check skips that one link until then, and step 6 opens it.
