@@ -20,18 +20,18 @@ import { pictures } from '../pictures';
     </p>
 
     <div class="bench">
-      <Command look="hot" />
+      <Command look="hot" location="first-screen" />
       <div class="tongs">
-        <Image src={pictures.tongs} alt="" width={330} densities={[1, 2]} loading="eager" />
+        <Image src={pictures.tongs} alt="" width={330} densities={[1, 2]} />
       </div>
     </div>
 
     <NextPrompt />
 
     <div class="ways-in">
-      <Button href={links.cursor}>Add to Cursor</Button>
-      <Button href={links.vscode}>Add to VS Code</Button>
-      <OutLink href={links.repo}>Read the code on GitHub</OutLink>
+      <Button href={links.cursor} event="cursor-button">Add to Cursor</Button>
+      <Button href={links.vscode} event="vscode-button">Add to VS Code</Button>
+      <OutLink href={links.repo} event="github-link">Read the code on GitHub</OutLink>
     </div>
 
     <p class="note">Free and open source. No sign-up, no tracking cookies.</p>
@@ -44,7 +44,6 @@ import { pictures } from '../pictures';
       widths={[320, 454, 680, 908]}
       sizes="(max-width: 502px) 88vw, (max-width: 767px) 454px, (max-width: 1440px) 32vw, 454px"
       loading="eager"
-      fetchpriority="high"
     />
     <figcaption>Tandem, a shared grocery list.<br />Designed by an agent in framesmith.</figcaption>
   </figure>

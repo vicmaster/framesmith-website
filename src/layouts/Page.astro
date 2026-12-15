@@ -1,14 +1,22 @@
 ---
 import Footer from '../components/Footer.astro';
 import TopBar from '../components/TopBar.astro';
+import { analytics } from '../analytics';
+import hanken from '../assets/fonts/hanken-grotesk.woff2?url';
+import saira from '../assets/fonts/saira-condensed-600.woff2?url';
 import '../styles/global.css';
 
 interface Props {
   title: string;
   description: string;
+  /** Pages that should not be found, such as the 404, leave out the address and the share image. */
+  listed?: boolean;
 }
 
-const { title, description } = Astro.props;
+const { title, description, listed = true } = Astro.props;
+
+const address = new URL(Astro.url.pathname, Astro.site).href;
+const picture = new URL('/share.png', Astro.site).href;
 ---
 
 <!doctype html>
@@ -16,9 +24,43 @@ const { title, description } = Astro.props;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
+    <link rel="preload" href={saira} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={hanken} as="font" type="font/woff2" crossorigin />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {
+      listed ? (
+        <>
+          <link rel="canonical" href={address} />
+          <meta property="og:type" content="website" />
+          <meta property="og:site_name" content="framesmith" />
+          <meta property="og:url" content={address} />
+          <meta property="og:title" content={title} />
+          <meta property="og:description" content={description} />
+          <meta property="og:image" content={picture} />
+          <meta property="og:image:width" content="1200" />
+          <meta property="og:image:height" content="630" />
+          <meta property="og:image:alt" content="See the design before your agent writes the code. npx framesmith install" />
+          <meta name="twitter:card" content="summary_large_image" />
+        </>
+      ) : (
+        <meta name="robots" content="noindex" />
+      )
+    }
+    {
+      analytics.websiteId && (
+        <script
+          is:inline
+          defer
+          src={analytics.script}
+          data-website-id={analytics.websiteId}
+          data-domains="framesmith.dev"
+          data-exclude-search="true"
+          data-exclude-hash="true"
+        />
+      )
+    }
   </head>
   <body>
     <TopBar />
@@ -26,5 +68,11 @@ const { title, description } = Astro.props;
       <slot />
     </main>
     <Footer />
+
+    <script>
+      import { trackLinks } from '../scripts/track.js';
+
+      trackLinks();
+    </script>
   </body>
 </html>

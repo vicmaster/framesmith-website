@@ -24,6 +24,7 @@ npm run dev
 | `npm run check` | Checks types, and that the colours, type and spacing match the canvases |
 | `npm run check:approvals` | Checks that every canvas is still the approved version |
 | `npm test` | Builds the site and tests it in a browser. Run `npx playwright install chromium` once first |
+| `npm run metrics` | Prints last week's row for [`docs/metrics.md`](docs/metrics.md) |
 | `npm run tokens` | Rewrites `src/styles/tokens.css` after the design system changes |
 
 A visual change starts in the canvas, then goes into the code. The spec is in [`docs/specs/SITE-SPEC.md`](docs/specs/SITE-SPEC.md).

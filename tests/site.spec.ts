@@ -1,5 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
+import { analytics } from '../src/analytics';
 
 const pages = [
   { path: '/', status: 200 },
@@ -8,12 +9,14 @@ const pages = [
 
 for (const { path, status } of pages) {
   test.describe(path, () => {
-    test(`answers ${status}, from this site only, with no cookies and no errors`, async ({ page, context, baseURL }) => {
+    test(`answers ${status}, with no cookies, no other sites and no errors`, async ({ page, context, baseURL }) => {
       const outside: string[] = [];
       const errors: string[] = [];
 
+      // The analytics script is the one outside request. Stand in for it, so the tests never reach Umami.
+      await page.route(analytics.script, (route) => route.fulfill({ contentType: 'text/javascript', body: '' }));
       page.on('request', (request) => {
-        if (!request.url().startsWith(baseURL!)) outside.push(request.url());
+        if (!request.url().startsWith(baseURL!) && request.url() !== analytics.script) outside.push(request.url());
       });
       page.on('pageerror', (error) => errors.push(error.message));
       page.on('console', (message) => {
@@ -84,4 +87,26 @@ test('keeps workers.dev addresses out of search engines, and framesmith.dev in',
     expect(await robots(path, 'branch-framesmith-website.account.workers.dev')).toBe('noindex');
     expect(await robots(path, 'framesmith.dev')).toBeUndefined();
   }
+});
+
+test('tells search engines and link previews about the home page', async ({ page, request }) => {
+  await page.goto('/');
+  const content = (selector: string) => page.locator(selector).getAttribute('content');
+
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', 'https://framesmith.dev/');
+  expect((await content('meta[name="description"]'))!.length).toBeLessThanOrEqual(160);
+
+  expect(await content('meta[property="og:image"]')).toBe('https://framesmith.dev/share.png');
+  const picture = await (await request.get('/share.png')).body();
+  expect([picture.readUInt32BE(16), picture.readUInt32BE(20)]).toEqual([1200, 630]);
+
+  expect(await (await request.get('/robots.txt')).text()).toContain('Sitemap: https://framesmith.dev/sitemap.xml');
+  expect(await (await request.get('/sitemap.xml')).text()).toContain('<loc>https://framesmith.dev/</loc>');
+});
+
+test('keeps the 404 out of search engines', async ({ page }) => {
+  await page.goto('/no-such-page');
+
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex');
+  await expect(page.locator('link[rel="canonical"]')).toHaveCount(0);
 });

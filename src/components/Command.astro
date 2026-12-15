@@ -4,12 +4,14 @@ import Icon from './Icon.astro';
 
 interface Props {
   look: 'hot' | 'dark';
+  /** Where on the page it is, so copies are counted apart. */
+  location: 'first-screen' | 'end';
 }
 
-const { look } = Astro.props;
+const { look, location } = Astro.props;
 ---
 
-<div class:list={['command', look]} data-command data-state="ready">
+<div class:list={['command', look]} data-command={location} data-state="ready">
   <code>npx framesmith install</code>
   <button type="button">
     <Icon name="copy" size={20} class="ready" />
