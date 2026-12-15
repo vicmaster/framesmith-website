@@ -1,0 +1,13 @@
+{
+  "boundAt": "2026-12-15T13:38:44.205Z",
+  "projects": [
+    {
+      "dir": "site",
+      "id": "repo-proj-J7yoG-DO",
+      "name": "Site"
+    }
+  ],
+  "schemaVersion": 1,
+  "workspaceId": "repo-ws-kEg5qNK6",
+  "workspaceName": "framesmith.dev"
+}
