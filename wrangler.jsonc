@@ -4,6 +4,8 @@
   "compatibility_date": "2026-12-15",
   // Only files, no Worker script. framesmith.dev is connected at launch.
   "workers_dev": true,
+  // `wrangler preview` refuses to run without this block, even when it has nothing to set.
+  "previews": {},
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page"
