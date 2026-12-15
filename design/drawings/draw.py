@@ -98,12 +98,13 @@ def lay(img,unit,radius,cut,pad=20,padx=None,bar=5,over_=18,side='right',ink=INK
 
 
 # ---- the table: scratches, rubbed chalk, and the square holes of a smith's layout table
-def steel(n,w,h,holes=None,seed=1,fade=0):
+def steel(n,w,h,holes=None,seed=1,fade=0,y0=60):
+    # y0 places the rows evenly about the middle, so a section that crops the picture never slices one
     r=np.random.default_rng(seed); S=2
     L=Image.new('L',(w*S,h*S),0); D=Image.new('L',(w*S,h*S),0); dl=ImageDraw.Draw(L); dd=ImageDraw.Draw(D)
-    for k in range(int(w*h/5200)):
+    for k in range(int(w*h/8600)):
         x,y=r.random()*w*S,r.random()*h*S; a=r.normal(-.16,.22)+(math.pi/2 if r.random()<.07 else 0); ln=r.gamma(2,60)*S
-        d=dl if r.random()<.6 else dd; v=int(r.uniform(10,34)); b=r.normal(0,ln*.02)
+        d=dl if r.random()<.6 else dd; v=int(r.uniform(6,17)); b=r.normal(0,ln*.02)
         d.line([(x,y),(x+math.cos(a)*ln/2,y+math.sin(a)*ln/2+b),(x+math.cos(a)*ln,y+math.sin(a)*ln)],fill=v,width=1 if r.random()<.8 else 2)
     li=np.asarray(L.resize((w,h),Image.LANCZOS)).astype(np.float32); da=np.asarray(D.resize((w,h),Image.LANCZOS)).astype(np.float32)*1.5
     # old chalk, rubbed off by a sleeve
@@ -116,10 +117,10 @@ def steel(n,w,h,holes=None,seed=1,fade=0):
     li=np.clip(li+sm*26,0,60); A=np.maximum(li,da); o=np.zeros((h,w,4),np.uint8); w1=(li>=da)[...,None]; o[...,:3]=np.where(w1,INK,(10,8,6)); o[...,3]=np.clip(A,0,90)
     if holes:
         c=120; sz=24
-        for yy in range(60,h-30,c):
+        for yy in range(y0,h-30,c):
             for xx in range(48,w,c):
                 if not holes(xx,yy): continue
-                o[yy:yy+sz,xx:xx+sz,:3]=(0x1A,0x17,0x13); o[yy:yy+sz,xx:xx+sz,3]=165
+                o[yy:yy+sz,xx:xx+sz,:3]=(0x1A,0x17,0x13); o[yy:yy+sz,xx:xx+sz,3]=125
                 o[yy+sz:yy+sz+1,xx:xx+sz,:3]=INK; o[yy+sz:yy+sz+1,xx:xx+sz,3]=46; o[yy:yy+sz,xx+sz:xx+sz+1,:3]=INK; o[yy:yy+sz,xx+sz:xx+sz+1,3]=30
     if fade: o[:fade,:,3]=(o[:fade,:,3]*np.linspace(0,1,fade)[:,None]).astype(np.uint8)
     save(n,o)
@@ -127,28 +128,51 @@ def steel(n,w,h,holes=None,seed=1,fade=0):
 
 edges_only = lambda x, y: x < 60 or x > 1340
 steel('steel', 1440, 960, seed=3, fade=60, holes=lambda x, y: x < 60 or x > 1360)
-steel('steel2', 1440, 920, seed=8, holes=edges_only)
+steel('steel2', 1440, 960, seed=8, holes=edges_only, y0=48)
 steel('steel3', 1440, 2110, seed=12, holes=edges_only)
-steel('steel4', 1440, 920, seed=27, holes=edges_only)
-steel('steelshare', 1200, 630, seed=3, holes=lambda x, y: 700 < x < 800)
+steel('steel4', 1440, 920, seed=27, holes=edges_only, y0=88)
+steel('steelshare', 1200, 630, seed=3, holes=lambda x, y: 700 < x < 800 and y < 500)
 
 # ---- tongs gripping the right end of the hot bar
-S=4; W0,H0=330,132; T=Image.new('RGBA',(W0*S,H0*S),(0,0,0,0)); d=ImageDraw.Draw(T); s=lambda pts:[(x*S,y*S) for x,y in pts]
-def rein(y0,y1,y2,th0,th1,x0,x1,col):
-    up=[];lo=[]
-    for q in np.linspace(0,1,40):
-        x=x0+(x1-x0)*q; y=(1-q)**2*y0+2*(1-q)*q*y1+q*q*y2; t=th0+(th1-th0)*q; up.append((x,y-t/2)); lo.append((x,y+t/2))
-    d.polygon(s(up+lo[::-1]),fill=col); d.ellipse([ (x1-th1/2)*S,(y2-th1/2)*S,(x1+th1/2)*S,(y2+th1/2)*S],fill=col)
-    d.line(s([(x,y+2.5) for x,y in up[2:-1]]),fill=hi[col],width=int(1.6*S))
-A1,B1='#87959A','#65737A'; hi={A1:'#AEB9BB',B1:'#8C999B'}
-# lower jaw goes to the upper rein, behind
-d.polygon(s([(0,108),(0,122),(64,122),(96,92),(120,66),(106,52),(78,82),(56,106)]),fill=B1); d.line(s([(1,109.5),(57,108),(80,84),(106,55)]),fill=hi[B1],width=int(1.6*S))
-rein(58,34,26,17,10,108,268,B1)
-d.polygon(s([(0,10),(0,24),(56,26),(78,50),(106,80),(120,66),(96,40),(64,10)]),fill=A1); d.line(s([(1,11.5),(63,11.5),(95,42),(118,66)]),fill=hi[A1],width=int(1.6*S))
-rein(74,98,106,17,10,108,268,A1)
-d.ellipse([s([(88,48)])[0],s([(124,84)])[0]],fill=A1); d.ellipse([s([(97,57)])[0],s([(115,75)])[0]],fill='#C3CCCC'); d.ellipse([s([(99,59)])[0],s([(113,73)])[0]],fill='#A2AEAF')
-tg=np.array(T.resize((W0*2,H0*2),Image.LANCZOS)); rr=np.random.default_rng(3); gn=noise(tg.shape[:2],2.2,rr)*.6+noise(tg.shape[:2],5,rr)*.4
-tg[...,:3]=np.clip(tg[...,:3]*(1-.20*np.clip((gn-.56)*6,0,1))[...,None],0,255).astype(np.uint8); save('tongs',Image.fromarray(tg))
+# Blacksmith's tongs, not scissors: flat jaws along the bar, a plain boss close to its end,
+# long reins that run almost parallel, and the ring a smith slides along them to lock the grip.
+def tongs():
+    Z, w, h = 4, 330, 132
+    i = Image.new('RGBA', (w * Z, h * Z), (0, 0, 0, 0))
+    g = ImageDraw.Draw(i)
+    s = lambda pts: [(x * Z, y * Z) for x, y in pts]
+    light, dark, edge = '#87959A', '#65737A', '#AEB9BB'
+
+    def rein(y0, y1, x0, x1, t0, t1, colour):
+        up, low = [], []
+        for q in np.linspace(0, 1, 40):
+            x, y, t = x0 + (x1 - x0) * q, y0 + (y1 - y0) * q ** 1.6, t0 + (t1 - t0) * q
+            up.append((x, y - t / 2))
+            low.append((x, y + t / 2))
+        g.polygon(s(up + low[::-1]), fill=colour)
+        g.ellipse([(x1 - t1 / 2) * Z, (y1 - t1 / 2) * Z, (x1 + t1 / 2) * Z, (y1 + t1 / 2) * Z], fill=colour)
+        g.line(s([(x, y + 2) for x, y in up[1:]]), fill=edge if colour == light else '#8C999B', width=int(1.4 * Z))
+
+    # the jaws follow the bar's two edges, then close fast behind its end
+    g.polygon(s([(0, 106), (0, 125), (62, 125), (78, 116), (106, 82), (122, 66), (104, 50), (88, 70), (60, 106)]), fill=dark)
+    rein(60, 52, 104, 288, 17, 11, dark)
+    g.polygon(s([(0, 7), (0, 26), (60, 26), (88, 62), (104, 82), (122, 66), (106, 50), (78, 16), (62, 7)]), fill=light)
+    g.line(s([(1, 9), (61, 9), (77, 18), (105, 52)]), fill=edge, width=int(1.4 * Z))
+    rein(72, 80, 104, 288, 17, 11, light)
+    g.ellipse([88 * Z, 47 * Z, 126 * Z, 85 * Z], fill=light)                 # the boss
+    g.ellipse([101 * Z, 60 * Z, 113 * Z, 72 * Z], fill='#55636A')            # the rivet
+    # the ring
+    g.rounded_rectangle([212 * Z, 42 * Z, 227 * Z, 90 * Z], radius=7 * Z, fill='#55636A')
+    g.rounded_rectangle([215 * Z, 44 * Z, 219 * Z, 88 * Z], radius=2 * Z, fill='#8C999B')
+
+    a = np.array(i.resize((w * 2, h * 2), Image.LANCZOS))
+    r = np.random.default_rng(3)
+    grain = noise(a.shape[:2], 2.2, r) * .6 + noise(a.shape[:2], 5, r) * .4
+    a[..., :3] = np.clip(a[..., :3] * (1 - .20 * np.clip((grain - .56) * 6, 0, 1))[..., None], 0, 255).astype(np.uint8)
+    return Image.fromarray(a)
+
+
+save('tongs', tongs())
 
 # ---- grain that eats into live lettering: flecks in the colour of the ground
 def flecks(n,w,h,col,seed):
@@ -204,7 +228,7 @@ save('eight',blend(cl,bb))
 
 # ---- hero: whole rows finished, the rest still drawn, beside a rule marked in real pixels
 ph=lambda x: t[116:1804,x:x+780]
-hp=lay(ph(158),2,48,((0,.665),(1,.565)),pad=3,padx=13,over_=12,side='above',seed=3)
+hp=lay(ph(158),2,48,((0,.619),(1,.588)),pad=3,padx=13,over_=12,side='above',seed=3)
 rw=38; ru=Image.new('RGBA',(rw*2*2,hp.shape[0]*2),(0,0,0,0)); g=ImageDraw.Draw(ru); Z=4
 g.rectangle((0,3*Z,rw*Z-1,(3+844)*Z),fill='#7B898E'); g.rectangle((0,3*Z,2*Z,(3+844)*Z),fill='#9AA7AA'); F=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial Narrow Bold.ttf',13*Z)
 for k in range(1,85):
@@ -228,7 +252,7 @@ save('rule', chalk_from(lambda e: cv2.line(e, (6, 18), (2874, 18), 255, 1), 2880
 
 # ---- the next screen, drawn in steel on the hot plate
 cr = R(screen('framesmith-support-dashboard'), 1500)[4:930, 262:1496]
-a = chalk(cr, unit=2.1, frame_radius=10, seed=23, lo=14, hi=34, width=1.35)
+a = chalk(cr, unit=2.1, frame_radius=10, seed=23, lo=14, hi=34, width=1.75)
 o = np.zeros(a.shape + (4,), np.uint8)
 o[..., :3], o[..., 3] = DEEP, a
 save('next', o)
@@ -263,7 +287,7 @@ def q1():
 def corners(e,x,y,w,h):
     for (cx,cy,sx,sy) in((x,y,1,1),(x+w,y,-1,1),(x,y+h,1,-1),(x+w,y+h,-1,-1)): P(e,[(cx+sx*w*.13,cy),(cx,cy),(cx,cy+sy*w*.13)])
 save('step1',blend(cv(corners,seed=2),q1())); save('step2',blend(cv(s2,seed=3),cv(s2hot,seed=4,ink=HOT,width=2)))
-save('step3',lay(lab,U,3,None,pad=9,seed=6,extra=foot)); save('step4',lay(lab,U,3,((0,.44),(1,.60)),side='below',**kw))
+save('step3',lay(lab,U,3,None,pad=9,seed=6,extra=foot)); save('step4',lay(lab,U,3,((0,.485),(1,.53)),side='below',**kw))
 def tick(e,x,y,w,h): P(e,[(x+w*.79,y+h*.545),(x+w*.865,y+h*.615),(x+w*1.02,y+h*.46)])
 save('step5',blend(lay(lab,U,3,((0,-9),(1,-9)),side='below',**kw),cv(tick,seed=8,ink=HOT,width=4.0,wobble=.4)))
 
@@ -297,7 +321,7 @@ def rubbed():
     page = R(m, 1500)
     h, w = page.shape[:2]
     lines = np.zeros((h + 2 * pad, w + 2 * pad), np.float32)
-    lines[pad:pad + h, pad:pad + w] = chalk(page, unit=u, frame_radius=8, seed=15).astype(np.float32) / 255
+    lines[pad:pad + h, pad:pad + w] = chalk(page, unit=u, frame_radius=8, seed=15, width=1.5).astype(np.float32) / 255
     H, W = lines.shape
     X, Y = np.meshgrid(np.arange(W, dtype=np.float32), np.arange(H, dtype=np.float32))
     wiped, dragged = np.zeros_like(lines), np.zeros_like(lines)
