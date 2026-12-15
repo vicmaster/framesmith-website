@@ -47,55 +47,65 @@ The heading "1. It asks about your product", in a list of five steps, is reporte
 
 **Here:** we wrote the value on the node.
 
+### 6. The standalone viewer says the project has no design direction
+
+1. Bind a repo, roll a direction for its project and design a canvas until `canvas_evaluate` says `READY` with the direction review passed.
+2. Open the canvas in the standalone viewer (`npx -p framesmith framesmith-viewer`).
+3. The Quality tab shows 99 instead of 100, with "Cliché · no-direction: This canvas's project has no design direction".
+
+The direction is in the repo's `.framesmith/directions.json`. The viewer's score is documented as the same one the agent sees.
+
+**Here:** nothing to work around. Ignore that line in the viewer.
+
 ## Missing
 
-### 6. The direction review asks every page about the home page
+### 7. The direction review asks every page about the home page
 
 `firstScreen` describes one screen, and the review asks whether each canvas in the project shows it. A 404 page that follows the direction can only pass by pretending to show the home page's hero.
 
 **Here:** the 404 is a state variant of Home, which inherits Home's review. We reviewed it separately on the three questions that do apply.
 
-### 7. No way to place a picture from disk
+### 8. No way to place a picture from disk
 
 An image node takes a URL or a data URI. A local file has to travel through the agent as base64, which is too large for a real picture.
 
 **Here:** we put the files in `.framesmith/assets/`, named by the start of their SHA-256 like framesmith's own, and wrote `asset:<file>` as the `src`. It renders only after the canvas is reloaded from disk.
 
-### 8. Images can't carry alternative text
+### 9. Images can't carry alternative text
 
 There is no `alt` on an image node and the rendered `<img>` has none, so the design can't specify it and nothing checks for it.
 
 **Here:** each image node's name holds its alternative text.
 
-### 9. No difference between screen sizes beyond stacking and wrapping
+### 10. No difference between screen sizes beyond stacking and wrapping
 
 A node can't be hidden, resized or restyled at one breakpoint. The copy button can't fill the width on phones, for example.
 
 **Here:** decorations sit in a clipped frame, so they fall outside it on narrow screens.
 
-### 10. `project_set_design_system` can't set tracking or remove the dark theme
+### 11. `project_set_design_system` can't set tracking or remove the dark theme
 
 Its typography takes size, family, weight and line height, and replaces the whole role, so setting a size drops the generated `letterSpacing`. A site with one theme also can't drop the generated `dark` layer, which keeps being checked for contrast.
 
 **Here:** we edited `.framesmith/workspace.json` by hand.
 
-### 11. Reviews stay on one machine
+### 12. Reviews stay on one machine
 
 The viewer answers only on the machine it runs on, so a developer can't send a product person a link. The site's team section has to say so.
 
 ## Confusing
 
-### 12. Stress reports a heading as cut off when it isn't
+### 13. Stress reports a heading as cut off when it isn't
 
 A frame with a `minHeight` that exactly fits two lines of a condensed face is reported as clipped by 6 px when the text grows. The glyphs reach past their line box, but nothing is cut.
 
 **Here:** we removed the `minHeight`.
 
-### 13. 100/100 comes before the design is any good
+### 14. 100/100 comes before the design is any good
 
 The home page scored 100 with a clean stress run while a blind review of the same page failed two of the four direction questions. The directive does say `NOT READY`, but the score is what you see first.
 
-### 14. The token check counts words that can't be tokens
+### 15. The token check counts words that can't be tokens
 
 `canvas_evaluate` warns when under 30% of values use tokens. It counts every string value, so `layout: "vertical"`, `position: "absolute"` and an image's `src` count as values that should be tokens, while `padding: ["$space-md", "$space-lg"]` doesn't count at all. On a small canvas with a few pictures, a correct design gets a blocking warning.
 
