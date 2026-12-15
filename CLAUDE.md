@@ -4,6 +4,19 @@
 
 - This repo is the marketing site for framesmith, at framesmith.dev. framesmith itself lives in github.com/vicmaster/framesmith.
 
+## Stack
+
+- Astro and plain CSS, built to static files. Cloudflare Workers serves them with no Worker script.
+- `src/styles/tokens.css` is generated from `.framesmith/workspace.json`. Never edit it: change the value in the design system, then run `npm run tokens`.
+- No inline styles or scripts: `public/_headers` blocks them.
+
+## Commands
+
+- `npm run dev`: the site on your machine.
+- `npm run check`: types, and that `tokens.css` matches the canvases.
+- `npm run check:approvals`: every canvas is still the version Victor approved.
+- `npm test`: builds the site and tests it in Cloudflare's local runtime.
+
 ## Design
 
 - Design every page with the framesmith MCP tools, and no other design tool, before writing any code for it.
@@ -18,6 +31,7 @@
 
 ## Workflow
 
+- Write everything as if the repo were public: no secrets, private paths or email addresses in files, commits, PRs or comments.
 - Specs live in `docs/specs/`.
 - Never commit to master: work on a branch and open a PR.
 - After Victor says a PR is merged, check out master, pull, and delete the branch.

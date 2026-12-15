@@ -118,3 +118,9 @@ The home page scored 100 with a clean stress run while a blind review of the sam
 `canvas_evaluate` warns when under 30% of values use tokens. It counts every string value, so `layout: "vertical"`, `position: "absolute"` and an image's `src` count as values that should be tokens, while `padding: ["$space-md", "$space-lg"]` doesn't count at all. On a small canvas with a few pictures, a correct design gets a blocking warning.
 
 **Here:** we removed optional layout properties from the share image until it passed. Nothing about the design got better.
+
+### 17. The viewer doesn't show the repo you start it in
+
+Clone a repo that has a `.framesmith/` folder, go into it and run `npx -p framesmith framesmith-viewer`. The canvases aren't there: the viewer lists only repos already in `~/.framesmith/registry.json`, and starting it inside a repo doesn't add one. Starting the MCP server in the same folder does, and then the viewer shows them.
+
+**Here:** the README tells people to start their coding agent in the clone first.
