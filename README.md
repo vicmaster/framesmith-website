@@ -1,6 +1,6 @@
 # framesmith-website
 
-The marketing site for [framesmith](https://github.com/vicmaster/framesmith), at framesmith.dev. It is designed in framesmith, and the canvases are in this repo.
+The marketing site for [framesmith](https://github.com/vicmaster/framesmith), at [framesmith.dev](https://framesmith.dev). It is designed in framesmith, and the canvases are in this repo.
 
 ## Open the canvases
 

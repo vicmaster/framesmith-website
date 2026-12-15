@@ -2,7 +2,7 @@
 
 One row a week, Monday to Sunday. `npm run metrics` prints the row with npm downloads and whether the week was quiet. Fill in the rest from Umami, which keeps only six months.
 
-**Launched:** not yet
+**Launched:** 2026-12-15. The verdict is due from 2027-02-09, eight weeks later.
 
 ## How to read it
 
