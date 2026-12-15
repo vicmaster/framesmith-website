@@ -124,3 +124,9 @@ The home page scored 100 with a clean stress run while a blind review of the sam
 Clone a repo that has a `.framesmith/` folder, go into it and run `npx -p framesmith framesmith-viewer`. The canvases aren't there: the viewer lists only repos already in `~/.framesmith/registry.json`, and starting it inside a repo doesn't add one. Starting the MCP server in the same folder does, and then the viewer shows them.
 
 **Here:** the README tells people to start their coding agent in the clone first.
+
+### 18. The drift check misses text that is on the page
+
+`check-drift` reported six sentences missing from the built home page. All six are there. The importer joins two paragraphs of the same style that sit next to each other, and splits text at a `<br>` or at a link inside a sentence, and the check then compares whole strings. To reproduce: put `<p>One.</p><p>Two.</p>` with the same style on a page, draw the same two texts on a canvas, and run the check.
+
+**Here:** `tests/drift.spec.ts` runs the check, then looks for each "missing" sentence in the page's own text. It fails only when the sentence really isn't there.
