@@ -1,14 +1,17 @@
 ---
 import { links } from '../links';
 import Mark from './Mark.astro';
+
+// On the home page, jump within it. A full address would reload the page for visitors who arrive with a ?query.
+const home = Astro.url.pathname === '/' ? '' : '/';
 ---
 
 <header>
   <a class="brand" href="/"><Mark /><span>framesmith</span></a>
   <nav aria-label="Main">
-    <a href="/#how-it-works">How it works</a>
-    <a href="/#screens">Screens</a>
-    <a href="/#for-teams">For teams</a>
+    <a href={`${home}#how-it-works`}>How it works</a>
+    <a href={`${home}#screens`}>Screens</a>
+    <a href={`${home}#for-teams`}>For teams</a>
     <a href={links.repo} data-event="github-link">GitHub</a>
   </nav>
 </header>
