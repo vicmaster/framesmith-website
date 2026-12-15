@@ -1,0 +1,27 @@
+---
+import Page from '../layouts/Page.astro';
+---
+
+<Page
+  title="framesmith: see the design before your agent writes the code"
+  description="framesmith gives your coding agent a canvas, a design direction and a quality bar. You review the design in your browser before any code is written."
+>
+  <main>
+    <h1>See the design before your agent writes the code.</h1>
+    <p><a href="https://github.com/vicmaster/framesmith">framesmith on GitHub</a></p>
+  </main>
+</Page>
+
+<style>
+  main {
+    display: grid;
+    gap: var(--space-lg);
+    padding: var(--pad-4xl);
+  }
+
+  h1 {
+    max-width: 760px;
+    font: var(--font-display);
+    letter-spacing: var(--tracking-display);
+  }
+</style>
