@@ -1,0 +1,46 @@
+---
+interface Props {
+  href: string;
+  look?: 'outline' | 'hot';
+}
+
+const { href, look = 'outline' } = Astro.props;
+---
+
+<a class={look} href={href}><slot /></a>
+
+<style>
+  /* Sizes are framesmith's own for a medium and a large button. */
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-sm);
+    white-space: nowrap;
+    text-decoration: none;
+    transition: background-color var(--motion-fast), color var(--motion-fast);
+  }
+
+  .outline {
+    height: 44px;
+    padding: 0 16px;
+    border: 1px solid var(--edge, var(--color-border-strong));
+    font-size: 1rem;
+    font-weight: 600;
+  }
+
+  .hot {
+    height: 52px;
+    padding: 0 20px;
+    background: var(--color-accent);
+    color: var(--color-text-on-hot);
+    font-size: 1.0625rem;
+    font-weight: 600;
+  }
+
+  .outline:hover,
+  .hot:hover {
+    background: var(--hover-ground, var(--color-text-primary));
+    color: var(--hover-ink, var(--color-text-on-hot));
+  }
+</style>

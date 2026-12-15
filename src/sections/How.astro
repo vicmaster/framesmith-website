@@ -1,0 +1,114 @@
+---
+import { Image } from 'astro:assets';
+import Steel from '../components/Steel.astro';
+import { pictures } from '../pictures';
+
+const steps = [
+  {
+    picture: pictures.stepAsk,
+    alt: 'Chalk lettering on bare steel: Who is it for? What must it do?',
+    heading: 'It asks about your product',
+    body: "Who it is for and what the screen must do. It doesn't ask you to pick colours.",
+  },
+  {
+    picture: pictures.stepRoll,
+    alt: 'Six small chalk sketches, with the jute sack circled in orange',
+    heading: 'It rolls\na direction',
+    body: "Five to seven ideas, each from an object or material in your product's world. framesmith picks one by seed, and you can choose another.",
+  },
+  {
+    picture: pictures.stepPattern,
+    alt: 'The whole coffee label drawn in chalk',
+    heading: 'It starts from a tested pattern',
+    body: "11 web pages, 6 phone screens and 6 desktop-app screens, each scoring above 95 on framesmith's own checks.",
+  },
+  {
+    picture: pictures.stepCheck,
+    alt: 'The label half chalk and half finished, with a hot orange edge between',
+    heading: 'It passes the quality gate',
+    body: 'Contrast, spacing, empty and loading states, long text, and the signs of machine-made UI. The agent fixes what fails before it shows you anything.',
+  },
+  {
+    picture: pictures.stepApprove,
+    alt: 'The finished label with an orange chalk tick',
+    heading: 'You\napprove it',
+    body: "Open the design in your browser, click what you'd change and leave a comment. The code starts when you say yes.",
+  },
+];
+---
+
+<section id="how-it-works">
+  <Steel src={pictures.steelMid} />
+
+  <h2>Five steps before any code</h2>
+
+  <ol>
+    {
+      steps.map(({ picture, alt, heading, body }, index) => (
+        <li>
+          <Image src={picture} alt={alt} widths={[230, 320, 460, 598]} sizes="(max-width: 499px) 320px, (max-width: 1440px) 30vw, 230px" />
+          <h3>
+            <span class="number">{index + 1}</span>
+            <span class="name">{heading}</span>
+          </h3>
+          <p class="quiet">{body}</p>
+        </li>
+      ))
+    }
+  </ol>
+</section>
+
+<style>
+  section {
+    position: relative;
+    display: grid;
+    gap: var(--space-3xl);
+    padding: var(--pad-5xl) var(--gutter);
+  }
+
+  h2,
+  ol {
+    position: relative;
+  }
+
+  ol {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-lg);
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    min-width: 0;
+  }
+
+  li img {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  h3 {
+    display: flex;
+    gap: var(--space-xs);
+    padding-top: var(--pad-sm);
+  }
+
+  /* Three and two, instead of four and one left over. */
+  @media (min-width: 768px) and (max-width: 1264px) {
+    ol {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  .number {
+    color: var(--color-accent);
+  }
+
+  .name {
+    white-space: pre-line;
+  }
+</style>

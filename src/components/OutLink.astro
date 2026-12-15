@@ -1,0 +1,35 @@
+---
+// A link that leaves the site.
+import Icon from './Icon.astro';
+
+interface Props {
+  href: string;
+}
+
+const { href } = Astro.props;
+---
+
+<a href={href}><span><slot /></span><Icon name="arrow-up-right" size={14} /></a>
+
+<style>
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-height: 24px;
+    font-weight: 500;
+    line-height: 1.3;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+
+  @media (pointer: coarse) {
+    a {
+      min-height: 44px;
+    }
+  }
+</style>

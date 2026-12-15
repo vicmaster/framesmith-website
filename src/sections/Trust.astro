@@ -1,0 +1,93 @@
+---
+import { Image } from 'astro:assets';
+import Steel from '../components/Steel.astro';
+import { pictures } from '../pictures';
+
+const reasons = [
+  { heading: 'Open source', body: 'MIT licensed. Read every line on GitHub.' },
+  { heading: 'Your designs can live in your repo', body: 'Each one is a JSON file next to your code, and it shows up in your diffs.' },
+  {
+    heading: 'Works with your client',
+    body: 'Claude Code, Codex, Cursor, Windsurf, VS Code, Claude Desktop, Gemini CLI, Zed, and any other client that runs MCP servers.',
+  },
+];
+---
+
+<section>
+  <Steel src={pictures.steelDeep} />
+
+  <div class="words">
+    <h2>Nothing to lock you in</h2>
+    <Image
+      src={pictures.filesInRepo}
+      alt="Three files drawn in chalk: two code files and, between them in orange, home.json, the design"
+      widths={[320, 520, 780, 1040]}
+      sizes="(max-width: 591px) 88vw, (max-width: 767px) 520px, (max-width: 1440px) 40vw, 520px"
+    />
+  </div>
+
+  <ul>
+    {
+      reasons.map(({ heading, body }) => (
+        <li>
+          <Image class="line" src={pictures.chalkLine} alt="" widths={[600, 1200]} sizes="600px" />
+          <h3>{heading}</h3>
+          <p class="quiet">{body}</p>
+        </li>
+      ))
+    }
+  </ul>
+</section>
+
+<style>
+  section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3xl);
+    padding: var(--pad-4xl) var(--gutter);
+    background: var(--color-bg-deep);
+  }
+
+  .words {
+    position: relative;
+    display: grid;
+    gap: var(--space-xl);
+    width: 100%;
+    max-width: 580px;
+  }
+
+  .words img {
+    width: 100%;
+    max-width: 520px;
+  }
+
+  ul {
+    position: relative;
+    display: grid;
+    gap: var(--space-lg);
+    width: 100%;
+    max-width: 600px;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    display: grid;
+    gap: var(--space-2xs);
+  }
+
+  .line {
+    width: 100%;
+    height: 9px;
+    margin-bottom: calc(var(--space-lg) - var(--space-2xs));
+    object-fit: cover;
+  }
+
+  @media (max-width: 767px) {
+    section {
+      flex-direction: column;
+    }
+  }
+</style>

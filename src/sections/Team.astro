@@ -1,0 +1,64 @@
+---
+import { Image } from 'astro:assets';
+import Steel from '../components/Steel.astro';
+import { pictures } from '../pictures';
+---
+
+<section id="for-teams">
+  <Steel src={pictures.steelMid} />
+
+  <Image
+    class="picture"
+    src={pictures.viewer}
+    alt="framesmith's viewer reviewing this very page: a comment is pinned to the headline; the lower edge is still in chalk"
+    widths={[400, 760, 1140, 1520]}
+    sizes="(max-width: 767px) 88vw, (max-width: 1440px) 53vw, 760px"
+  />
+
+  <div class="words">
+    <h2>Review the screen, not the pull request</h2>
+    <p class="quiet">
+      Product people can say what's wrong while it is still a design. Sit down with the developer, or open your own copy of the repo with framesmith installed, and look at the screen in the browser.
+    </p>
+    <p class="quiet">
+      Press Comment, click the part you mean and write what you'd change. The comment is saved with the design, and the agent fixes it and replies.
+    </p>
+  </div>
+</section>
+
+<style>
+  section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3xl);
+    padding: var(--pad-5xl) var(--gutter);
+  }
+
+  .picture {
+    position: relative;
+    flex: 0 1 100%;
+    min-width: 0;
+    width: 100%;
+    max-width: 760px;
+  }
+
+  .words {
+    position: relative;
+    display: grid;
+    gap: var(--space-lg);
+    width: 100%;
+    max-width: 420px;
+  }
+
+  @media (max-width: 767px) {
+    section {
+      flex-direction: column;
+    }
+
+    .picture {
+      flex: none;
+    }
+  }
+</style>

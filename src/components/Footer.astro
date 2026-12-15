@@ -1,0 +1,60 @@
+---
+import { links } from '../links';
+---
+
+<footer>
+  <nav aria-label="Footer">
+    <a href={links.repo}>GitHub</a>
+    <a href={links.npm}>npm</a>
+    <a href={links.docs}>Docs</a>
+    <a href={links.releases}>Watch releases</a>
+    <a href={links.licence}>Licence</a>
+  </nav>
+  <p class="quiet">No tracking cookies. No sign-up.</p>
+</footer>
+
+<style>
+  footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-lg);
+    padding: var(--pad-2xl) var(--gutter);
+    background: var(--color-bg-deep);
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-lg);
+  }
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  p {
+    font: var(--font-label);
+  }
+
+  @media (pointer: coarse) {
+    nav {
+      row-gap: 0;
+    }
+
+    a {
+      min-height: 44px;
+    }
+  }
+</style>

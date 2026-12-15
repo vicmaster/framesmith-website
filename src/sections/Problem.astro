@@ -1,0 +1,62 @@
+---
+import { Image } from 'astro:assets';
+import Steel from '../components/Steel.astro';
+import { pictures } from '../pictures';
+---
+
+<section>
+  <Steel src={pictures.steelDeep} />
+
+  <div class="words">
+    <h2>Agents write UI fast.<br />It tends to look the same.</h2>
+    <p class="lead quiet">
+      We asked one model for landing pages, with no design tool. Six of eight came back with cream paper and a serif headline. And you only see it once the code exists, when the design is already a pull request.
+    </p>
+  </div>
+
+  <Image
+    class="picture"
+    src={pictures.landingPages}
+    alt="Drawing of eight landing pages laid out on the steel: six are the same cream page with a serif headline, two are different"
+    widths={[400, 608, 900, 1216]}
+    sizes="(max-width: 767px) 88vw, (max-width: 1440px) 42vw, 608px"
+  />
+</section>
+
+<style>
+  section {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3xl);
+    padding: var(--pad-5xl) var(--gutter);
+    background: var(--color-bg-deep);
+  }
+
+  .words {
+    position: relative;
+    display: grid;
+    gap: var(--space-lg);
+    width: 100%;
+    max-width: 620px;
+  }
+
+  .picture {
+    position: relative;
+    flex: 0 1 100%;
+    min-width: 0;
+    width: 100%;
+    max-width: 608px;
+  }
+
+  @media (max-width: 767px) {
+    section {
+      flex-direction: column;
+    }
+
+    .picture {
+      flex: none;
+    }
+  }
+</style>
