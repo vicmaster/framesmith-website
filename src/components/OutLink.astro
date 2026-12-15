@@ -4,12 +4,14 @@ import Icon from './Icon.astro';
 
 interface Props {
   href: string;
+  /** The name a click is counted under. */
+  event?: string;
 }
 
-const { href } = Astro.props;
+const { href, event } = Astro.props;
 ---
 
-<a href={href}><span><slot /></span><Icon name="arrow-up-right" size={14} /></a>
+<a href={href} data-event={event}><span><slot /></span><Icon name="arrow-up-right" size={14} /></a>
 
 <style>
   a {

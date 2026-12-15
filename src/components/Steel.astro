@@ -11,7 +11,7 @@ interface Props {
 const { src, eager = false } = Astro.props;
 ---
 
-<Image src={src} alt="" widths={[720, 1440]} sizes="100vw" loading={eager ? 'eager' : 'lazy'} />
+<Image src={src} alt="" widths={[720, 1440]} sizes="100vw" loading={eager ? 'eager' : 'lazy'} fetchpriority={eager ? 'high' : 'auto'} />
 
 <style>
   img {

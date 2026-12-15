@@ -1,3 +1,5 @@
+import { track } from './track.js';
+
 const BACK_TO_READY = 2000;
 
 const keys = /Mac|iPhone|iPad/.test(navigator.userAgent) ? '⌘C' : 'Ctrl+C';
@@ -17,6 +19,7 @@ function setUp(command) {
 
   /** @type {number | undefined} */
   let timer;
+  let counted = false;
 
   /** @param {keyof typeof states} state */
   function show(state) {
@@ -28,10 +31,18 @@ function setUp(command) {
     if (state === 'copied') timer = window.setTimeout(() => show('ready'), BACK_TO_READY);
   }
 
+  function done() {
+    show('copied');
+
+    // Once per page load, so a double click is one copy.
+    if (!counted) track('copy-install', { location: command.dataset.command ?? '' });
+    counted = true;
+  }
+
   button.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(code.innerText);
-      show('copied');
+      done();
     } catch {
       getSelection()?.selectAllChildren(code);
       show('refused');
@@ -40,7 +51,7 @@ function setUp(command) {
 
   // The visitor pressed the keys we asked for.
   document.addEventListener('copy', () => {
-    if (command.dataset.state === 'refused') show('copied');
+    if (command.dataset.state === 'refused') done();
   });
 }
 

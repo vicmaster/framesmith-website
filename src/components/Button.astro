@@ -1,13 +1,15 @@
 ---
 interface Props {
   href: string;
+  /** The name a click is counted under. */
+  event?: string;
   look?: 'outline' | 'hot';
 }
 
-const { href, look = 'outline' } = Astro.props;
+const { href, event, look = 'outline' } = Astro.props;
 ---
 
-<a class={look} href={href}><slot /></a>
+<a class={look} href={href} data-event={event}><slot /></a>
 
 <style>
   /* Sizes are framesmith's own for a medium and a large button. */

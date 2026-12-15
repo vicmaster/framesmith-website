@@ -15,7 +15,7 @@ const Heading = `h${level}` as const;
 
 <Heading>
   <slot />
-  <Image src={grain} alt="" loading={eager ? 'eager' : 'lazy'} />
+  <Image src={grain} alt="" widths={[620, 760, 1080, 1440]} sizes="(max-width: 767px) 400px, 760px" loading={eager ? 'eager' : 'lazy'} />
 </Heading>
 
 <style>

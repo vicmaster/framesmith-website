@@ -16,12 +16,12 @@ import { pictures } from '../pictures';
   <div class="plate">
     <div class="words">
       <ChalkHeading level={2} grain={pictures.grainInstall}>Design the next screen first</ChalkHeading>
-      <Command look="dark" />
+      <Command look="dark" location="end" />
       <NextPrompt />
 
       <div class="ways-in">
-        <Button href={links.cursor}>Add to Cursor</Button>
-        <Button href={links.vscode}>Add to VS Code</Button>
+        <Button href={links.cursor} event="cursor-button">Add to Cursor</Button>
+        <Button href={links.vscode} event="vscode-button">Add to VS Code</Button>
         <OutLink href={links.install}>Every other way to install</OutLink>
       </div>
 
