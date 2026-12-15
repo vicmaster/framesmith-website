@@ -8,6 +8,7 @@
 
 - Astro and plain CSS, built to static files. Cloudflare Workers serves them with no Worker script.
 - `src/styles/tokens.css` is generated from `.framesmith/workspace.json`. Never edit it: change the value in the design system, then run `npm run tokens`.
+- Pictures come straight from `.framesmith/assets/`, named in `src/pictures.ts`.
 - No inline styles or scripts: `public/_headers` blocks them.
 
 ## Commands

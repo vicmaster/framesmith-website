@@ -1,0 +1,139 @@
+---
+import { Image } from 'astro:assets';
+import OutLink from '../components/OutLink.astro';
+import Steel from '../components/Steel.astro';
+import { links } from '../links';
+import { pictures } from '../pictures';
+---
+
+<section id="screens">
+  <Steel src={pictures.steelTall} />
+
+  <div class="words">
+    <h2>Three briefs, three different worlds</h2>
+    <p class="lead quiet">
+      An agent built each of these on its own, from a brief of about 200 words. The products are test briefs, not real companies.
+    </p>
+  </div>
+
+  <figure>
+    <Image
+      src={pictures.cadence}
+      alt="Cadence, a podcast editor: the left edge is still a chalk drawing, the rest is the finished dark green editor with lime waveforms"
+      widths={[400, 800, 1248, 1872, 2446]}
+      sizes="(max-width: 1440px) 87vw, 1248px"
+    />
+    <figcaption>
+      <h3>Cadence, a podcast editor</h3>
+      <p class="quiet">Direction: the acoustic foam of a home recording closet. Everything is quiet except the voice.</p>
+    </figcaption>
+  </figure>
+
+  <div class="pair">
+    <figure>
+      <Image
+        src={pictures.marrow}
+        alt="Marrow, a coffee shop's product page with a stencilled sack label: the left is finished, the right is still chalk"
+        widths={[400, 731, 1100, 1462]}
+        sizes="(max-width: 767px) 88vw, (max-width: 1440px) 51vw, 731px"
+      />
+      <figcaption>
+        <h3>Marrow, a coffee roaster's shop</h3>
+        <p class="quiet">Direction: the jute sack green coffee ships in. The product page is a stencilled origin label.</p>
+      </figcaption>
+    </figure>
+
+    <figure>
+      <Image
+        src={pictures.tandemStates}
+        alt="Tandem's empty and loading states on two phones, each with its lower edge still in chalk"
+        widths={[320, 469, 700, 938]}
+        sizes="(max-width: 767px) 88vw, (max-width: 1440px) 33vw, 469px"
+      />
+      <figcaption class="tucked">
+        <h3>Tandem, a shared grocery list</h3>
+        <p class="quiet">Direction: the red hand basket. It fills as you pick things up, and its empty and loading states are designed too.</p>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="links">
+    <p class="lead strong">This page was designed in framesmith. <a href={links.canvas}>See its canvas</a>.</p>
+    <OutLink href={links.gallery}>See how each one was made</OutLink>
+  </div>
+</section>
+
+<style>
+  section {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-3xl);
+    padding: var(--pad-5xl) var(--gutter);
+    background: var(--color-bg-deep);
+  }
+
+  .words {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: end;
+    gap: var(--space-2xl);
+  }
+
+  .words .lead {
+    max-width: 520px;
+  }
+
+  .pair {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1.5595fr) minmax(0, 1fr);
+    align-items: start;
+    gap: var(--space-2xl);
+  }
+
+  figure {
+    position: relative;
+    display: grid;
+    gap: var(--space-md);
+  }
+
+  figure img {
+    width: 100%;
+  }
+
+  figcaption {
+    display: grid;
+    gap: var(--space-2xs);
+  }
+
+  .tucked {
+    padding-left: var(--pad-xs);
+  }
+
+  .links {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-lg);
+  }
+
+  .links p a {
+    text-underline-offset: 2px;
+  }
+
+  @media (max-width: 767px) {
+    .words,
+    .pair {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .links {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+</style>

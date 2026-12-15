@@ -1,0 +1,136 @@
+---
+import { Image } from 'astro:assets';
+import Button from '../components/Button.astro';
+import ChalkHeading from '../components/ChalkHeading.astro';
+import Command from '../components/Command.astro';
+import NextPrompt from '../components/NextPrompt.astro';
+import OutLink from '../components/OutLink.astro';
+import Steel from '../components/Steel.astro';
+import { links } from '../links';
+import { pictures } from '../pictures';
+---
+
+<section>
+  <Steel src={pictures.steelHero} eager />
+
+  <div class="words">
+    <ChalkHeading level={1} grain={pictures.grainHeadline} eager>See the design before your agent writes the code.</ChalkHeading>
+    <p class="support lead quiet">
+      framesmith gives your coding agent a canvas, a design direction and a quality bar. The agent designs the screen, you review it in your browser, and the code comes after you approve.
+    </p>
+
+    <div class="bench">
+      <Command look="hot" />
+      <div class="tongs">
+        <Image src={pictures.tongs} alt="" width={330} densities={[1, 2]} loading="eager" />
+      </div>
+    </div>
+
+    <NextPrompt />
+
+    <div class="ways-in">
+      <Button href={links.cursor}>Add to Cursor</Button>
+      <Button href={links.vscode}>Add to VS Code</Button>
+      <OutLink href={links.repo}>Read the code on GitHub</OutLink>
+    </div>
+
+    <p class="note">Free and open source. No sign-up, no tracking cookies.</p>
+  </div>
+
+  <figure>
+    <Image
+      src={pictures.tandem}
+      alt="Tandem, a shared grocery list: the top is the finished red screen, the bottom is still its chalk drawing on steel, with a hot orange edge between them and a steel rule alongside"
+      widths={[320, 454, 680, 908]}
+      sizes="(max-width: 502px) 88vw, (max-width: 767px) 454px, (max-width: 1440px) 32vw, 454px"
+      loading="eager"
+      fetchpriority="high"
+    />
+    <figcaption>Tandem, a shared grocery list.<br />Designed by an agent in framesmith.</figcaption>
+  </figure>
+</section>
+
+<style>
+  section {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    align-items: start;
+    gap: var(--space-lg);
+    padding: var(--pad-xs) var(--gutter) var(--pad-2xl);
+  }
+
+  .words {
+    position: relative;
+    display: grid;
+    gap: var(--space-md);
+    max-width: 800px;
+    padding-top: var(--pad-xl);
+  }
+
+  .support {
+    max-width: 640px;
+  }
+
+  .bench {
+    position: relative;
+    padding: var(--pad-lg) 0;
+  }
+
+  /* Ends where the picture begins, so on narrower screens the tongs run under the steel rule. */
+  .tongs {
+    position: absolute;
+    top: 0;
+    right: calc(-1 * var(--space-lg));
+    left: 466px;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  .tongs img {
+    max-width: none;
+  }
+
+  .ways-in {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-md);
+    padding-top: var(--pad-xs);
+  }
+
+  .note {
+    font: var(--font-label);
+  }
+
+  figure {
+    position: relative;
+    display: grid;
+    gap: var(--space-xs);
+    justify-self: end;
+    width: 100%;
+    max-width: 454px;
+  }
+
+  figure img {
+    width: 100%;
+  }
+
+  figcaption {
+    padding-left: var(--pad-2xl);
+    font: var(--font-caption);
+  }
+
+  /* Below this the bar is narrower than the tongs' reach. */
+  @media (max-width: 991px) {
+    .tongs {
+      display: none;
+    }
+  }
+
+  @media (max-width: 767px) {
+    section {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>

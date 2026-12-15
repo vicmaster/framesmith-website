@@ -1,0 +1,105 @@
+---
+// The install command and its copy button. src/scripts/copy.js moves it between its states.
+import Icon from './Icon.astro';
+
+interface Props {
+  look: 'hot' | 'dark';
+}
+
+const { look } = Astro.props;
+---
+
+<div class:list={['command', look]} data-command data-state="ready">
+  <code>npx framesmith install</code>
+  <button type="button">
+    <Icon name="copy" size={20} class="ready" />
+    <Icon name="check" size={20} class="copied" />
+    <Icon name="keyboard" size={20} class="refused" />
+    <span data-label>Copy</span>
+  </button>
+  <span class="visually-hidden" role="status"></span>
+</div>
+
+<script>
+  import '../scripts/copy.js';
+</script>
+
+<style>
+  .command {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+    width: 100%;
+    padding: var(--pad-md) var(--pad-md) var(--pad-md) var(--pad-lg);
+    background: var(--ground);
+    color: var(--ink);
+  }
+
+  .hot {
+    --ground: var(--color-accent);
+    --ink: var(--color-text-on-hot);
+    --button-ink: var(--color-text-primary);
+
+    max-width: 520px;
+  }
+
+  .dark {
+    --ground: var(--color-text-on-hot);
+    --ink: var(--color-text-primary);
+    --button-ink: var(--color-text-on-hot);
+
+    max-width: 560px;
+  }
+
+  code {
+    font: var(--font-command);
+  }
+
+  code::selection {
+    background: var(--ink);
+    color: var(--ground);
+  }
+
+  button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 52px;
+    padding: 0 20px;
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: var(--ink);
+    color: var(--button-ink);
+    font-size: 1.0625rem;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: opacity var(--motion-fast);
+  }
+
+  button:hover {
+    opacity: 0.88;
+  }
+
+  /* The page's orange ring would vanish on the orange bar. */
+  button:focus-visible {
+    outline-color: var(--ink);
+  }
+
+  /* The icons are drawn by another component, so these need :global to reach them. */
+  .command:not([data-state='ready']) :global(.ready),
+  .command:not([data-state='copied']) :global(.copied),
+  .command:not([data-state='refused']) :global(.refused) {
+    display: none;
+  }
+
+  /* Without JavaScript the command is still text to select. */
+  @media (scripting: none) {
+    button {
+      display: none;
+    }
+  }
+</style>

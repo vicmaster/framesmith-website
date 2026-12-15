@@ -1,0 +1,120 @@
+---
+import { Image } from 'astro:assets';
+import Button from '../components/Button.astro';
+import ChalkHeading from '../components/ChalkHeading.astro';
+import Command from '../components/Command.astro';
+import NextPrompt from '../components/NextPrompt.astro';
+import OutLink from '../components/OutLink.astro';
+import Steel from '../components/Steel.astro';
+import { links } from '../links';
+import { pictures } from '../pictures';
+---
+
+<section>
+  <Steel src={pictures.steelMid} />
+
+  <div class="plate">
+    <div class="words">
+      <ChalkHeading level={2} grain={pictures.grainInstall}>Design the next screen first</ChalkHeading>
+      <Command look="dark" />
+      <NextPrompt />
+
+      <div class="ways-in">
+        <Button href={links.cursor}>Add to Cursor</Button>
+        <Button href={links.vscode}>Add to VS Code</Button>
+        <OutLink href={links.install}>Every other way to install</OutLink>
+      </div>
+
+      <p class="note">Needs Node 22.12 or newer.<br />It backs up your config files and changes only its own entry.</p>
+    </div>
+
+    <Image
+      class="next-screen"
+      src={pictures.nextScreen}
+      alt="The next screen, a support dashboard, drawn in dark chalk and waiting to be made"
+      widths={[320, 440, 880]}
+      sizes="(max-width: 500px) 84vw, 440px"
+    />
+
+    <div class="bar-end"></div>
+    <Image class="tongs" src={pictures.tongs} alt="" width={330} densities={[1, 2]} />
+  </div>
+</section>
+
+<style>
+  section {
+    --bleed: max(0px, (100% - 1440px) / 2);
+
+    position: relative;
+    padding: var(--pad-4xl) 0;
+    overflow: hidden;
+    background: var(--color-bg-deep);
+  }
+
+  /* A hot plate that runs in from the left edge of the table. */
+  .plate {
+    --intro-ink: var(--color-text-on-hot);
+    --edge: var(--color-text-on-hot);
+    --hover-ground: var(--color-text-on-hot);
+    --hover-ink: var(--color-text-primary);
+    --color-focus-ring: var(--color-text-on-hot);
+
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3xl);
+    width: calc(min(1238px, 96%) + var(--bleed));
+    padding: var(--pad-4xl) var(--pad-2xl) var(--pad-4xl) var(--gutter);
+    background: var(--color-accent);
+    color: var(--color-text-on-hot);
+  }
+
+  .words {
+    display: grid;
+    gap: var(--space-lg);
+    width: 580px;
+    max-width: 100%;
+  }
+
+  .ways-in {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-md);
+  }
+
+  .note {
+    font: var(--font-label);
+  }
+
+  .next-screen {
+    width: 440px;
+  }
+
+  .bar-end {
+    position: absolute;
+    top: 244px;
+    left: calc(100% - 2px);
+    width: 60px;
+    height: 84px;
+    background: var(--color-accent);
+  }
+
+  .tongs {
+    position: absolute;
+    top: 220px;
+    left: calc(100% - 4px);
+    max-width: none;
+    pointer-events: none;
+  }
+
+  /* Below this there is no table left beside the plate for the tongs to lie on. */
+  @media (max-width: 1359px) {
+    .bar-end,
+    .tongs {
+      display: none;
+    }
+  }
+</style>

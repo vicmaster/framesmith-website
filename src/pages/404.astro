@@ -1,24 +1,90 @@
 ---
+import { Image } from 'astro:assets';
+import Button from '../components/Button.astro';
+import ChalkHeading from '../components/ChalkHeading.astro';
+import OutLink from '../components/OutLink.astro';
+import Steel from '../components/Steel.astro';
 import Page from '../layouts/Page.astro';
+import { links } from '../links';
+import { pictures } from '../pictures';
 ---
 
 <Page title="There's no page here · framesmith" description="The link may be old, or the address has a typo.">
-  <main>
-    <h1>There's no page here.</h1>
-    <p>The link may be old, or the address has a typo.</p>
-    <p><a href="/">Go to the home page</a></p>
-  </main>
+  <section>
+    <Steel src={pictures.steelHero} eager />
+
+    <div class="words">
+      <ChalkHeading level={1} grain={pictures.grainHeadline} eager>There's no page here.</ChalkHeading>
+      <p class="lead quiet">The link may be old, or the address has a typo.</p>
+
+      <div class="ways-out">
+        <div class="bench">
+          <Button href="/" look="hot">Go to the home page</Button>
+          <Image class="tongs" src={pictures.tongs} alt="" width={200} densities={[1, 2]} loading="eager" />
+        </div>
+        <OutLink href={links.docs}>Read the docs on GitHub</OutLink>
+      </div>
+    </div>
+
+    <Image
+      class="picture"
+      src={pictures.wipedPage}
+      alt="A chalk drawing of a page beside a steel rule, smeared where someone has wiped it off the steel"
+      widths={[400, 710, 1065, 1420]}
+      sizes="(max-width: 767px) 88vw, (max-width: 1440px) 49vw, 710px"
+      loading="eager"
+    />
+  </section>
 </Page>
 
 <style>
-  main {
+  section {
+    position: relative;
     display: grid;
-    gap: var(--space-lg);
-    padding: var(--pad-4xl);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    align-items: center;
+    gap: var(--space-3xl);
+    padding: var(--pad-3xl) var(--gutter);
+    overflow: hidden; /* the tongs are longer than a small phone is wide */
   }
 
-  h1 {
-    font: var(--font-display);
-    letter-spacing: var(--tracking-display);
+  .words {
+    position: relative;
+    display: grid;
+    gap: var(--space-lg);
+  }
+
+  .lead {
+    max-width: 400px;
+  }
+
+  .ways-out {
+    display: grid;
+    justify-items: start;
+    gap: var(--space-sm);
+  }
+
+  .bench {
+    position: relative;
+    padding: var(--pad-md) 0;
+  }
+
+  .tongs {
+    position: absolute;
+    top: 2px;
+    left: 167px;
+    max-width: none;
+    pointer-events: none;
+  }
+
+  .picture {
+    position: relative;
+    width: 100%;
+  }
+
+  @media (max-width: 767px) {
+    section {
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
 </style>

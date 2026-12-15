@@ -49,12 +49,15 @@ for (const { path, status } of pages) {
       expect(violations).toEqual([]);
     });
 
-    test('fits the screen without scrolling sideways', async ({ page }) => {
+    test('fits every screen without scrolling sideways', async ({ page }) => {
       await page.goto(path);
 
-      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+      for (const width of [320, 390, 600, 768, 991, 1100, 1300, 1440, 1920]) {
+        await page.setViewportSize({ width, height: 900 });
+        const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 
-      expect(overflow).toBe(0);
+        expect(overflow, `at ${width}px`).toBe(0);
+      }
     });
 
     test('has no broken internal links or anchors', async ({ page, request, baseURL }) => {
