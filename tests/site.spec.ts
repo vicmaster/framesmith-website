@@ -1,5 +1,6 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test } from '@playwright/test';
+import { testAddress } from '../playwright.config';
 import { analytics } from '../src/analytics';
 
 const pages = [
@@ -79,13 +80,10 @@ for (const { path, status } of pages) {
   });
 }
 
-test('keeps workers.dev addresses out of search engines, and framesmith.dev in', async ({ request }) => {
-  const robots = async (path: string, host: string) => (await request.get(path, { headers: { host } })).headers()['x-robots-tag'];
-
+test('keeps the test addresses out of search engines, and framesmith.dev in', async ({ request }) => {
   for (const { path } of pages) {
-    expect(await robots(path, 'framesmith-website.account.workers.dev')).toBe('noindex');
-    expect(await robots(path, 'branch-framesmith-website.account.workers.dev')).toBe('noindex');
-    expect(await robots(path, 'framesmith.dev')).toBeUndefined();
+    expect((await request.get(testAddress + path)).headers()['x-robots-tag']).toBe('noindex');
+    expect((await request.get(path)).headers()['x-robots-tag']).toBeUndefined();
   }
 });
 

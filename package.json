@@ -13,7 +13,7 @@
     "tokens": "node scripts/tokens.mjs",
     "check": "node scripts/tokens.mjs --check && astro check",
     "check:approvals": "node scripts/approvals.mjs",
-    "test": "playwright test",
+    "test": "npm run build && playwright test",
     "metrics": "node scripts/metrics.mjs"
   },
   "dependencies": {

@@ -2,8 +2,9 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "framesmith-website",
   "compatibility_date": "2026-12-15",
-  // Only files, no Worker script. framesmith.dev is connected at launch.
+  // Only files, no Worker script.
   "workers_dev": true,
+  "routes": [{ "pattern": "framesmith.dev", "custom_domain": true }],
   // `wrangler preview` refuses to run without this block, even when it has nothing to set.
   "previews": {},
   "assets": {
