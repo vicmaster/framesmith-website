@@ -1,0 +1,297 @@
+{
+  "components": {},
+  "createdAt": "2026-12-15T14:18:17.078Z",
+  "fonts": [
+    {
+      "family": "Saira Condensed",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJROQgErUN8XuHNEtX81i9TmEkrvoutF2o-Srg.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "Saira Condensed",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnUchQ962fhC61Hg.woff2",
+      "weight": "500"
+    },
+    {
+      "family": "Saira Condensed",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnfc9Q962fhC61Hg.woff2",
+      "weight": "600"
+    },
+    {
+      "family": "Saira Condensed",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnGc5Q962fhC61Hg.woff2",
+      "weight": "700"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
+      "weight": "500"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
+      "weight": "600"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
+      "weight": "700"
+    }
+  ],
+  "id": "fERtYPBfCI",
+  "lastModified": "2026-12-15T15:09:09.374Z",
+  "metadata": {
+    "critique": {
+      "at": "2026-12-15T15:09:09.373Z",
+      "model": "gpt-6.1-terra",
+      "needsRevision": false,
+      "overall": 92,
+      "provider": "codex",
+      "rubric": {
+        "execution": {
+          "rationale": "The left edges and type spacing are consistent, though the caliper overlaps the command banner and the phone is cropped at the bottom.",
+          "score": 4
+        },
+        "hierarchy": {
+          "rationale": "The oversized headline leads the eye, followed by the orange install command and the phone preview.",
+          "score": 5
+        },
+        "restraint": {
+          "rationale": "A limited charcoal, white and orange palette keeps the industrial textures and illustrated tools from feeling excessive.",
+          "score": 4
+        },
+        "specificity": {
+          "rationale": "The framesmith wordmark, install command, ruler, caliper and partially sketched phone screen support a distinct design-tool message.",
+          "score": 5
+        },
+        "variety": {
+          "rationale": "The asymmetrical text-and-phone composition combines large typography, a rectangular command banner and measurement graphics.",
+          "score": 5
+        }
+      }
+    },
+    "directionReview": {
+      "answers": [
+        {
+          "evidence": [
+            "bYp5prHTRz",
+            "jEbQeBcQ2w",
+            "GBc-PM1IGs",
+            "RN0ygQv2mb",
+            "a7zOaGzscY"
+          ],
+          "id": "first-screen",
+          "note": "Independent reader: all four parts are there and readable.",
+          "pass": true
+        },
+        {
+          "evidence": [
+            "a7zOaGzscY"
+          ],
+          "id": "signature",
+          "note": "The half-finished phone is the strongest picture, with a clean orange edge, though it is drawn below life size.",
+          "pass": true
+        },
+        {
+          "evidence": [
+            "bYp5prHTRz",
+            "RN0ygQv2mb",
+            "GBc-PM1IGs",
+            "jEbQeBcQ2w",
+            "a7zOaGzscY"
+          ],
+          "id": "world",
+          "note": "A narrow pass: the same cues and the same blackboard doubt as the home page.",
+          "pass": true
+        },
+        {
+          "id": "refused",
+          "note": "No glow and no terminal window.",
+          "pass": true
+        }
+      ],
+      "at": "2026-12-15T15:08:15.120Z",
+      "chosen": 0,
+      "hash": "sha256r:829238fda3c7f728",
+      "seed": "691c13975a85196a"
+    },
+    "surface": {
+      "type": "web"
+    }
+  },
+  "name": "Share image",
+  "projectId": "repo-proj-J7yoG-DO",
+  "root": {
+    "alignItems": "start",
+    "children": [
+      {
+        "height": 630,
+        "id": "bYp5prHTRz",
+        "name": "Steel table",
+        "position": "absolute",
+        "src": "asset:58ac435f8309d1f5.webp",
+        "type": "image",
+        "width": 1200,
+        "x": 0,
+        "y": 0
+      },
+      {
+        "children": [
+          {
+            "alignItems": "center",
+            "children": [
+              {
+                "height": 56,
+                "id": "BTWUPFZPt1",
+                "minWidth": 56,
+                "name": "framesmith mark",
+                "src": "asset:02681d7517a5a7dd.svg",
+                "type": "image",
+                "width": 56
+              },
+              {
+                "color": "$text-primary",
+                "content": "framesmith",
+                "fontSize": "$title",
+                "id": "-ghrbaTG1y",
+                "lineHeight": 1,
+                "minWidth": 0,
+                "textOverflow": "ellipsis",
+                "type": "text"
+              }
+            ],
+            "gap": "$space-sm",
+            "id": "fOeYz-n3zn",
+            "layout": "horizontal",
+            "name": "Brand",
+            "type": "frame",
+            "width": 680
+          },
+          {
+            "children": [
+              {
+                "color": "$text-primary",
+                "content": "See the design before your agent writes the code.",
+                "fontSize": "$display",
+                "id": "jEbQeBcQ2w",
+                "letterSpacing": -1,
+                "name": "Share headline",
+                "type": "text"
+              },
+              {
+                "height": 300,
+                "id": "60PxRPkRjo",
+                "name": "Chalk grain",
+                "position": "absolute",
+                "src": "asset:a512eb240580c436.webp",
+                "type": "image",
+                "width": 680,
+                "x": 0,
+                "y": 0
+              }
+            ],
+            "id": "Udm2OFGbyU",
+            "layout": "vertical",
+            "name": "Chalk headline",
+            "position": "relative",
+            "type": "frame",
+            "width": 680
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "color": "$text-on-hot",
+                    "content": "npx framesmith install",
+                    "fontFamily": "mono",
+                    "fontSize": "$heading",
+                    "id": "3frNRjalRP",
+                    "letterSpacing": -0.5,
+                    "minWidth": 0,
+                    "textOverflow": "ellipsis",
+                    "type": "text"
+                  }
+                ],
+                "fill": "$accent",
+                "id": "GBc-PM1IGs",
+                "name": "Install command",
+                "padding": "$space-lg",
+                "type": "frame",
+                "width": 472
+              },
+              {
+                "height": 132,
+                "id": "RN0ygQv2mb",
+                "maxWidth": 330,
+                "name": "A smith's tongs gripping the hot bar",
+                "position": "absolute",
+                "src": "asset:40422f4518c6a715.webp",
+                "type": "image",
+                "width": 330,
+                "x": 418,
+                "y": 0
+              }
+            ],
+            "id": "219ul3sJ12",
+            "layout": "vertical",
+            "name": "Hot bar in the tongs",
+            "padding": [
+              "$space-lg",
+              0
+            ],
+            "position": "relative",
+            "type": "frame",
+            "width": 680
+          }
+        ],
+        "gap": "$space-lg",
+        "id": "p4V9fD4MQp",
+        "layout": "vertical",
+        "name": "Share words",
+        "position": "relative",
+        "type": "frame",
+        "width": 680
+      },
+      {
+        "id": "a7zOaGzscY",
+        "name": "Tandem's screen beside a steel rule, finished at the top and still a chalk drawing below a hot orange edge",
+        "position": "relative",
+        "src": "asset:1780ce53b980eb3f.webp",
+        "type": "image",
+        "width": 328
+      }
+    ],
+    "fill": "$bg-primary",
+    "gap": "$space-2xl",
+    "height": 630,
+    "id": "yF-RaXkC83",
+    "justifyContent": "space-between",
+    "layout": "horizontal",
+    "name": "Document",
+    "overflow": "hidden",
+    "padding": [
+      "$space-2xl",
+      "$space-3xl",
+      0,
+      "$space-3xl"
+    ],
+    "position": "relative",
+    "type": "document",
+    "width": 1200
+  },
+  "variables": {}
+}

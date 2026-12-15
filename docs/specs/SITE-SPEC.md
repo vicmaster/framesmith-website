@@ -58,7 +58,7 @@ Two pages at launch: the home page and a 404.
 | Headline | See the design before your agent writes the code. |
 | Supporting line | framesmith gives your coding agent a canvas, a design direction and a quality bar. The agent designs the screen, you review it in your browser, and the code comes after you approve. |
 | Command, with a copy button | `npx framesmith install` |
-| Copy button | Copy / Copied / Press Ctrl+C to copy (⌘C on a Mac) |
+| Copy button | Copy / Copied / Press Ctrl+C (Press ⌘C on a Mac) |
 | What happens next | Restart your client, then ask: |
 | First prompt | Use framesmith to design the home screen of my app. |
 | Smaller links | Add to Cursor · Add to VS Code · Read the code on GitHub |
@@ -77,7 +77,7 @@ Top navigation: the framesmith mark and name, then How it works, Screens, For te
 **Heading:** Five steps before any code
 
 1. **It asks about your product.** Who it is for and what the screen must do. It doesn't ask you to pick colours.
-2. **It rolls a direction.** Five to seven ideas, each built around an object or material from your product's world. framesmith picks one by seed, so the model's favourite look doesn't win by default. You can choose another.
+2. **It rolls a direction.** Five to seven ideas, each from an object or material in your product's world. framesmith picks one by seed, and you can choose another.
 3. **It starts from a tested pattern.** 11 web pages, 6 phone screens and 6 desktop-app screens, each scoring above 95 on framesmith's own checks.
 4. **It passes the quality gate.** Contrast, spacing, empty and loading states, long text, and the signs of machine-made UI. The agent fixes what fails before it shows you anything.
 5. **You approve it.** Open the design in your browser, click what you'd change and leave a comment. The code starts when you say yes.
@@ -150,7 +150,7 @@ Install times are measured on one Mac, so they stay off the page.
 | # | Requirement | Check |
 |---|---|---|
 | FR-D1 | One design direction for the whole site, rolled with `design_direction` from 5 to 7 candidates and chosen by Victor. The design system comes from it. | The record in `.framesmith/directions.json`. |
-| FR-D2 | Three canvases: Home, 404 and the share image (1200×630). Home has two state variants: command copied, and copy failed. | `canvas_list`. |
+| FR-D2 | Two canvases, Home and the share image (1200×630), and three state variants of Home: command copied, copy failed, and the 404. The 404 is a variant because framesmith's direction review asks every page whether it shows the home page's first screen. | `canvas_list`. |
 | FR-D3 | Every canvas is `READY` in detailed mode, with its direction review passed on evidence and a full clean stress run. | `canvas_evaluate`, `canvas_stress`. |
 | FR-D4 | Flat colours. No gradients, no purple or indigo, no glows. One theme, set by the direction's ground colour. | Review; `canvas_evaluate`. |
 | FR-D5 | At 390×844 the first screen shows the headline, the command and its copy button without scrolling. At 1440×900 it also shows the design. | `screenshot_responsive`. |
@@ -259,7 +259,7 @@ All of these targets are judgement. They are reviewed after four weeks of real d
 
 ## 3. PLAN
 
-**Design.** One framesmith project, Site, which already exists. Home starts from a marketing pattern, the 404 from `onboarding`, and the share image is drawn from Home's parts. Figures used on the canvases are recorded with `canvas_set_facts`. The screens come from framesmith's `docs/`: `framesmith-tandem.png`, `framesmith-cadence.png`, `framesmith-marrow.png` and `framesmith-feedback.png`, copied into this repo at full size.
+**Design.** One framesmith project, Site, which already exists. Home starts from a marketing pattern, the 404 from `onboarding` (then moved into a variant of Home), and the share image is drawn from Home's parts. Figures used on the canvases are recorded with `canvas_set_facts`. The screens come from framesmith's `docs/`: `framesmith-tandem.png`, `framesmith-cadence.png`, `framesmith-marrow.png` and `framesmith-support-dashboard.png`, copied into `design/drawings/`. The scripts there trace them into the chalk drawings. The viewer picture is a real screenshot of framesmith's viewer with this page open in it.
 
 **Code.**
 
