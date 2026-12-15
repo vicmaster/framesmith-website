@@ -1,0 +1,1781 @@
+{
+  "components": {
+    "cmp-footer": {
+      "alignItems": "center",
+      "children": [
+        {
+          "alignItems": "center",
+          "children": [
+            {
+              "color": "$text-primary",
+              "id": "aqgDdwc07l",
+              "label": "GitHub",
+              "type": "link"
+            },
+            {
+              "color": "$text-primary",
+              "id": "GhIsoUtjY1",
+              "label": "npm",
+              "type": "link"
+            },
+            {
+              "color": "$text-primary",
+              "id": "zDF910O0YF",
+              "label": "Docs",
+              "type": "link"
+            },
+            {
+              "color": "$text-primary",
+              "id": "ZIwvPbPYlg",
+              "label": "Watch releases",
+              "type": "link"
+            },
+            {
+              "color": "$text-primary",
+              "id": "ry22ZLN5rO",
+              "label": "Licence",
+              "type": "link"
+            }
+          ],
+          "gap": "$space-lg",
+          "id": "nTPP5ltqob",
+          "layout": "horizontal",
+          "name": "Footer links",
+          "responsive": "wrap",
+          "type": "frame"
+        },
+        {
+          "color": "$text-secondary",
+          "content": "No tracking cookies. No sign-up.",
+          "fontSize": "$label",
+          "id": "key3nmTtZf",
+          "type": "text"
+        }
+      ],
+      "fill": "$bg-deep",
+      "gap": "$space-lg",
+      "id": "KqRStBODTp",
+      "justifyContent": "space-between",
+      "layout": "horizontal",
+      "name": "Footer",
+      "padding": [
+        "$space-2xl",
+        "$space-4xl"
+      ],
+      "responsive": "wrap",
+      "type": "frame",
+      "width": "100%"
+    },
+    "cmp-top-bar": {
+      "alignItems": "center",
+      "children": [
+        {
+          "alignItems": "center",
+          "children": [
+            {
+              "children": [
+                {
+                  "d": "M152 152H384V216H216V384H152Z M640 152H872V384H808V216H640Z M152 640H216V808H384V872H152Z M808 640H872V872H640V808H808Z M356 444H688V548H356Z",
+                  "fill": "$accent",
+                  "height": 40,
+                  "id": "y8tiT0x2dt",
+                  "name": "Brackets",
+                  "position": "absolute",
+                  "type": "path",
+                  "viewBox": "0 0 1024 1024",
+                  "width": 40,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "d": "M420 772V432Q420 252 600 252H676V372H600Q540 372 540 432V444H420V548H540V772Z",
+                  "fill": "$mark-letter",
+                  "height": 40,
+                  "id": "3Fm3V5rsFo",
+                  "name": "Letter f",
+                  "position": "absolute",
+                  "type": "path",
+                  "viewBox": "0 0 1024 1024",
+                  "width": 40,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "fill": "$mark-ground",
+              "height": 40,
+              "id": "U8uDu64ow9",
+              "layout": "vertical",
+              "name": "framesmith mark",
+              "position": "relative",
+              "type": "frame",
+              "width": 40
+            },
+            {
+              "color": "$text-primary",
+              "content": "framesmith",
+              "fontSize": "$heading",
+              "id": "6K5-9x_1BE",
+              "lineHeight": 1,
+              "name": "Wordmark",
+              "type": "text"
+            }
+          ],
+          "gap": "$space-sm",
+          "id": "TDD5JY-dMR",
+          "layout": "horizontal",
+          "name": "Brand",
+          "type": "frame",
+          "width": "fit-content"
+        },
+        {
+          "alignItems": "center",
+          "children": [
+            {
+              "color": "$text-primary",
+              "id": "hoOgTUkO4E",
+              "label": "How it works",
+              "type": "link"
+            },
+            {
+              "color": "$text-primary",
+              "id": "YD_wyls6pN",
+              "label": "Screens",
+              "type": "link"
+            },
+            {
+              "color": "$text-primary",
+              "id": "lq7XVWZ1uO",
+              "label": "For teams",
+              "type": "link"
+            },
+            {
+              "color": "$text-primary",
+              "id": "IMshogk6WF",
+              "label": "GitHub",
+              "type": "link"
+            }
+          ],
+          "gap": "$space-lg",
+          "id": "68iTRWu7Vz",
+          "layout": "horizontal",
+          "maxWidth": "100%",
+          "minWidth": 0,
+          "name": "Page links",
+          "type": "frame",
+          "width": "auto",
+          "wrap": true
+        }
+      ],
+      "gap": "$space-md",
+      "id": "ITdzaO_esf",
+      "justifyContent": "space-between",
+      "layout": "horizontal",
+      "name": "Top bar",
+      "padding": [
+        "$space-md",
+        "$space-4xl"
+      ],
+      "responsive": "wrap",
+      "type": "frame",
+      "width": "100%",
+      "wrap": true
+    }
+  },
+  "createdAt": "2026-12-15T14:07:07.661Z",
+  "fonts": [
+    {
+      "family": "Saira Condensed",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJROQgErUN8XuHNEtX81i9TmEkrvoutF2o-Srg.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "Saira Condensed",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnUchQ962fhC61Hg.woff2",
+      "weight": "500"
+    },
+    {
+      "family": "Saira Condensed",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnfc9Q962fhC61Hg.woff2",
+      "weight": "600"
+    },
+    {
+      "family": "Saira Condensed",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnGc5Q962fhC61Hg.woff2",
+      "weight": "700"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
+      "weight": "400"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
+      "weight": "500"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
+      "weight": "600"
+    },
+    {
+      "family": "Hanken Grotesk",
+      "style": "normal",
+      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
+      "weight": "700"
+    }
+  ],
+  "id": "QYIZaMg9A8",
+  "lastModified": "2026-12-15T14:41:15.718Z",
+  "metadata": {
+    "directionReview": {
+      "answers": [
+        {
+          "evidence": [
+            "uCQJoBYmCI",
+            "mh-headline",
+            "QjD7JumjHx",
+            "dNBZslUuqE",
+            "AxE7RAwtWv"
+          ],
+          "id": "first-screen",
+          "note": "Independent reviewer, from screenshots only: steel table, tall chalk headline, one hot bar held in tongs, and a phone cut between finished and chalk.",
+          "pass": true
+        },
+        {
+          "evidence": [
+            "AxE7RAwtWv",
+            "BbuxFxlNFX",
+            "Qj5MCp7Az7",
+            "Hae6VCMbgp",
+            "oMjWZ3-wcr"
+          ],
+          "id": "signature",
+          "note": "The half-finished phone beside the rule is the strongest thing on the page, and the same cut carries through the steps, the three screens and the viewer.",
+          "pass": true
+        },
+        {
+          "evidence": [
+            "uCQJoBYmCI",
+            "dNBZslUuqE",
+            "w7zqsJvbcg",
+            "ytlXfiiW1n",
+            "Du7LMZH2Cn",
+            "z8THLJVRSP",
+            "5llts-FG_A",
+            "bLof_CTSb4",
+            "BbuxFxlNFX",
+            "C0Qr9j-2_J",
+            "oMjWZ3-wcr",
+            "0xTItU9678",
+            "GLINho4crU",
+            "frnu6ly6-C",
+            "QRSbusmNAa",
+            "1nSkJji_ZL"
+          ],
+          "id": "world",
+          "note": "Two earlier versions failed this question. In this one every section has chalk, a tool or hot metal on the steel; the files in Why trust it are the thinnest.",
+          "pass": true
+        },
+        {
+          "id": "refused",
+          "note": "No glow and no fake terminal; the orange is used as hot metal, not as a neon accent.",
+          "pass": true
+        }
+      ],
+      "at": "2026-12-15T14:41:15.718Z",
+      "chosen": 0,
+      "hash": "sha256r:16546d6934dff43c",
+      "seed": "691c13975a85196a"
+    },
+    "facts": [
+      "11 web pages",
+      "6 phone screens",
+      "6 desktop-app screens",
+      "above 95",
+      "200 words",
+      "Six of eight",
+      "Node 22.12"
+    ],
+    "provenance": {
+      "at": "2026-12-15T14:12:53.244Z",
+      "axes": {
+        "alignment": "centered",
+        "density": "airy",
+        "heroTreatment": "marquee",
+        "rhythm": "uniform"
+      },
+      "direction": "691c13975a85196a",
+      "purpose": "marketing",
+      "structure": "marquee-hero"
+    },
+    "surface": {
+      "type": "web"
+    }
+  },
+  "name": "Home",
+  "projectId": "repo-proj-J7yoG-DO",
+  "root": {
+    "children": [
+      {
+        "componentId": "cmp-top-bar",
+        "id": "ITdzaO_esf",
+        "name": "Top bar",
+        "type": "instance"
+      },
+      {
+        "alignItems": "start",
+        "children": [
+          {
+            "height": "100%",
+            "id": "uCQJoBYmCI",
+            "name": "Steel table with square holes and scratches",
+            "objectFit": "cover",
+            "position": "absolute",
+            "src": "asset:d60f8ad2c2bf56c9.webp",
+            "type": "image",
+            "width": "100%",
+            "x": 0,
+            "y": 0
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "color": "$text-primary",
+                    "content": "See the design before your agent writes the code.",
+                    "fontSize": "$display",
+                    "fontWeight": 600,
+                    "id": "mh-headline",
+                    "letterSpacing": -1,
+                    "lineHeight": 0.96,
+                    "maxWidth": 760,
+                    "name": "Headline",
+                    "textAlign": "left",
+                    "type": "text"
+                  },
+                  {
+                    "height": "100%",
+                    "id": "VivwWRDWQ9",
+                    "name": "Chalk grain",
+                    "objectFit": "cover",
+                    "position": "absolute",
+                    "src": "asset:a512eb240580c436.webp",
+                    "type": "image",
+                    "width": "100%",
+                    "x": 0,
+                    "y": 0
+                  }
+                ],
+                "id": "bpU91doRXq",
+                "layout": "vertical",
+                "maxWidth": 760,
+                "name": "Chalk headline",
+                "position": "relative",
+                "type": "frame",
+                "width": "100%"
+              },
+              {
+                "color": "$text-secondary",
+                "content": "framesmith gives your coding agent a canvas, a design direction and a quality bar. The agent designs the screen, you review it in your browser, and the code comes after you approve.",
+                "fontSize": "$lead",
+                "fontWeight": 400,
+                "id": "mh-subhead",
+                "lineHeight": 1.45,
+                "maxWidth": 640,
+                "name": "Subheadline",
+                "textAlign": "left",
+                "type": "text"
+              },
+              {
+                "children": [
+                  {
+                    "alignItems": "center",
+                    "children": [
+                      {
+                        "color": "$text-on-hot",
+                        "content": "npx framesmith install",
+                        "fontSize": "$command",
+                        "id": "D-0cVCPQqg",
+                        "minWidth": 0,
+                        "name": "Command",
+                        "type": "text"
+                      },
+                      {
+                        "color": "$text-primary",
+                        "cornerRadius": "$radius-sm",
+                        "fill": "$text-on-hot",
+                        "icon": "copy",
+                        "id": "oy4HAA_tOX",
+                        "label": "Copy",
+                        "name": "Copy button",
+                        "size": "lg",
+                        "type": "button"
+                      }
+                    ],
+                    "fill": "$accent",
+                    "gap": "$space-md",
+                    "id": "QjD7JumjHx",
+                    "justifyContent": "space-between",
+                    "layout": "horizontal",
+                    "maxWidth": 520,
+                    "name": "Install command",
+                    "padding": [
+                      "$space-md",
+                      "$space-md",
+                      "$space-md",
+                      "$space-lg"
+                    ],
+                    "responsive": "wrap",
+                    "type": "frame",
+                    "width": "100%",
+                    "wrap": true
+                  },
+                  {
+                    "height": 132,
+                    "id": "dNBZslUuqE",
+                    "maxWidth": 330,
+                    "name": "A smith's tongs gripping the end of the hot bar",
+                    "position": "absolute",
+                    "src": "asset:a5d4c9d42fd57fba.webp",
+                    "type": "image",
+                    "width": 330,
+                    "x": 466,
+                    "y": 0
+                  }
+                ],
+                "id": "mEEcwDX7qo",
+                "layout": "vertical",
+                "name": "Hot bar in the tongs",
+                "overflow": "hidden",
+                "padding": [
+                  "$space-lg",
+                  0
+                ],
+                "position": "relative",
+                "type": "frame",
+                "width": "100%"
+              },
+              {
+                "children": [
+                  {
+                    "color": "$text-secondary",
+                    "content": "Restart your client, then ask:",
+                    "fontSize": "$body",
+                    "id": "38BAmdVNcH",
+                    "type": "text"
+                  },
+                  {
+                    "color": "$text-primary",
+                    "content": "Use framesmith to design the home screen of my app.",
+                    "fontSize": "$lead",
+                    "fontWeight": 600,
+                    "id": "PjvPiLYaet",
+                    "name": "First prompt",
+                    "type": "text"
+                  }
+                ],
+                "gap": "$space-2xs",
+                "id": "duv-xdM0RA",
+                "layout": "vertical",
+                "maxWidth": 640,
+                "name": "What happens next",
+                "type": "frame",
+                "width": "100%"
+              },
+              {
+                "alignItems": "center",
+                "children": [
+                  {
+                    "cornerRadius": "$radius-sm",
+                    "id": "o-BVP8yFei",
+                    "label": "Add to Cursor",
+                    "stroke": "$border-strong",
+                    "type": "button",
+                    "variant": "secondary"
+                  },
+                  {
+                    "cornerRadius": "$radius-sm",
+                    "id": "owt7j7wMm6",
+                    "label": "Add to VS Code",
+                    "stroke": "$border-strong",
+                    "type": "button",
+                    "variant": "secondary"
+                  },
+                  {
+                    "color": "$text-primary",
+                    "fontSize": "$body",
+                    "icon": "arrow-up-right",
+                    "iconPosition": "trailing",
+                    "id": "m5oZOBbUz2",
+                    "label": "Read the code on GitHub",
+                    "type": "link"
+                  }
+                ],
+                "gap": "$space-md",
+                "id": "Rj5Oit55vE",
+                "layout": "horizontal",
+                "name": "Other ways in",
+                "padding": [
+                  "$space-xs",
+                  0,
+                  0,
+                  0
+                ],
+                "responsive": "wrap",
+                "type": "frame",
+                "width": "100%"
+              },
+              {
+                "color": "$text-primary",
+                "content": "Free and open source. No sign-up, no tracking cookies.",
+                "fontSize": "$label",
+                "id": "Kin0PUlHOw",
+                "name": "Note",
+                "type": "text"
+              }
+            ],
+            "gap": "$space-md",
+            "id": "RnnDdv9qI-",
+            "layout": "vertical",
+            "maxWidth": 800,
+            "name": "Hero words",
+            "padding": [
+              "$space-xl",
+              0,
+              0,
+              0
+            ],
+            "position": "relative",
+            "type": "frame",
+            "width": "100%"
+          },
+          {
+            "alignItems": "end",
+            "children": [
+              {
+                "children": [
+                  {
+                    "id": "AxE7RAwtWv",
+                    "name": "Tandem, a shared grocery list: the top is the finished red screen, the bottom is still its chalk drawing on steel, with a hot orange edge between them and a steel rule alongside",
+                    "src": "asset:06acf6129763165b.webp",
+                    "type": "image",
+                    "width": "100%"
+                  },
+                  {
+                    "children": [
+                      {
+                        "color": "$text-primary",
+                        "content": "Tandem, a shared grocery list.\nDesigned by an agent in framesmith.",
+                        "fontSize": "$caption",
+                        "id": "9eBArKOG3v",
+                        "name": "Hero caption",
+                        "type": "text"
+                      }
+                    ],
+                    "id": "Cw8YyCaeip",
+                    "name": "Hero caption row",
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      48
+                    ],
+                    "type": "frame",
+                    "width": "100%"
+                  }
+                ],
+                "gap": "$space-xs",
+                "id": "z9Z3es6HYa",
+                "layout": "vertical",
+                "maxWidth": 454,
+                "name": "Hero screen",
+                "type": "frame",
+                "width": "100%"
+              }
+            ],
+            "id": "MLOxenpa6t",
+            "layout": "vertical",
+            "name": "Hero picture column",
+            "position": "relative",
+            "type": "frame",
+            "width": "100%"
+          }
+        ],
+        "fill": "$bg-primary",
+        "gap": "$space-lg",
+        "gridColumns": [
+          1.65,
+          1
+        ],
+        "id": "mh-hero",
+        "justifyContent": "space-between",
+        "layout": "grid",
+        "name": "Hero",
+        "padding": [
+          "$space-xs",
+          "$space-4xl",
+          "$space-2xl",
+          "$space-4xl"
+        ],
+        "position": "relative",
+        "responsive": "stack",
+        "type": "frame",
+        "width": "100%"
+      },
+      {
+        "alignItems": "center",
+        "children": [
+          {
+            "height": "100%",
+            "id": "w7zqsJvbcg",
+            "name": "Steel table",
+            "objectFit": "cover",
+            "position": "absolute",
+            "src": "asset:5138521e8503a46d.webp",
+            "type": "image",
+            "width": "100%",
+            "x": 0,
+            "y": 0
+          },
+          {
+            "children": [
+              {
+                "color": "$text-primary",
+                "content": "Agents write UI fast.\nIt tends to look the same.",
+                "fontSize": "$title",
+                "id": "xPSdQerSF6",
+                "name": "Problem heading",
+                "type": "text"
+              },
+              {
+                "color": "$text-secondary",
+                "content": "We asked one model for landing pages, with no design tool. Six of eight came back with cream paper and a serif headline. And you only see it once the code exists, when the design is already a pull request.",
+                "fontSize": "$lead",
+                "id": "qG2RhUPZWI",
+                "type": "text"
+              }
+            ],
+            "gap": "$space-lg",
+            "id": "M3hT-LPXXi",
+            "layout": "vertical",
+            "maxWidth": 620,
+            "name": "Problem words",
+            "position": "relative",
+            "type": "frame",
+            "width": "100%"
+          },
+          {
+            "id": "ytlXfiiW1n",
+            "maxWidth": 608,
+            "name": "Drawing of eight landing pages laid out on the steel: six are the same cream page with a serif headline, two are different",
+            "position": "relative",
+            "src": "asset:1eff4329b6ad2067.webp",
+            "type": "image",
+            "width": "100%"
+          }
+        ],
+        "fill": "$bg-deep",
+        "gap": "$space-3xl",
+        "id": "7wYUd06TIB",
+        "justifyContent": "space-between",
+        "layout": "horizontal",
+        "name": "The problem",
+        "padding": [
+          "$space-5xl",
+          "$space-4xl"
+        ],
+        "position": "relative",
+        "responsive": "stack",
+        "type": "frame",
+        "width": "100%"
+      },
+      {
+        "children": [
+          {
+            "height": "100%",
+            "id": "Du7LMZH2Cn",
+            "name": "Steel table",
+            "objectFit": "cover",
+            "position": "absolute",
+            "src": "asset:a2627584d36595b4.webp",
+            "type": "image",
+            "width": "100%",
+            "x": 0,
+            "y": 0
+          },
+          {
+            "color": "$text-primary",
+            "content": "Five steps before any code",
+            "fontSize": "$title",
+            "id": "ECfwatLgQ2",
+            "name": "How heading",
+            "position": "relative",
+            "type": "text"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "id": "z8THLJVRSP",
+                    "maxWidth": 320,
+                    "name": "Chalk lettering on bare steel: Who is it for? What must it do?",
+                    "src": "asset:c0160fe81c6a2feb.webp",
+                    "type": "image",
+                    "width": "100%"
+                  },
+                  {
+                    "alignItems": "start",
+                    "children": [
+                      {
+                        "color": "$accent",
+                        "content": "1",
+                        "fontSize": "$heading",
+                        "id": "Soi_JsHlKB",
+                        "type": "text"
+                      },
+                      {
+                        "color": "$text-primary",
+                        "content": "It asks about your product",
+                        "fontSize": "$heading",
+                        "id": "EnO0lz0bA_",
+                        "minWidth": 0,
+                        "type": "text"
+                      }
+                    ],
+                    "gap": "$space-xs",
+                    "id": "-zym1EA7Ba",
+                    "layout": "horizontal",
+                    "minHeight": null,
+                    "name": "Step 1 heading",
+                    "padding": null,
+                    "type": "frame",
+                    "width": "100%"
+                  },
+                  {
+                    "color": "$text-secondary",
+                    "content": "Who it is for and what the screen must do. It doesn't ask you to pick colours.",
+                    "fontSize": "$body",
+                    "id": "kvlZIPPUx3",
+                    "type": "text"
+                  }
+                ],
+                "gap": "$space-sm",
+                "id": "SKKWZitAQl",
+                "layout": "vertical",
+                "minWidth": 0,
+                "name": "Step 1",
+                "type": "frame",
+                "width": "100%"
+              },
+              {
+                "children": [
+                  {
+                    "id": "zHl_k-jVXB",
+                    "maxWidth": 320,
+                    "name": "Six small chalk sketches, with the jute sack circled in orange",
+                    "src": "asset:3e03f828406b3b89.webp",
+                    "type": "image",
+                    "width": "100%"
+                  },
+                  {
+                    "alignItems": "start",
+                    "children": [
+                      {
+                        "color": "$accent",
+                        "content": "2",
+                        "fontSize": "$heading",
+                        "id": "ekTyauNpG4",
+                        "type": "text"
+                      },
+                      {
+                        "color": "$text-primary",
+                        "content": "It rolls\na direction",
+                        "fontSize": "$heading",
+                        "id": "NGuQmqrLUG",
+                        "minWidth": 0,
+                        "type": "text"
+                      }
+                    ],
+                    "gap": "$space-xs",
+                    "id": "qfoWX0YU_0",
+                    "layout": "horizontal",
+                    "minHeight": null,
+                    "name": "Step 2 heading",
+                    "padding": null,
+                    "type": "frame",
+                    "width": "100%"
+                  },
+                  {
+                    "color": "$text-secondary",
+                    "content": "Five to seven ideas, each from an object or material in your product's world. framesmith picks one by seed, and you can choose another.",
+                    "fontSize": "$body",
+                    "id": "juWD6ZkZVZ",
+                    "type": "text"
+                  }
+                ],
+                "gap": "$space-sm",
+                "id": "RsU-ydwko5",
+                "layout": "vertical",
+                "minWidth": 0,
+                "name": "Step 2",
+                "type": "frame",
+                "width": "100%"
+              },
+              {
+                "children": [
+                  {
+                    "id": "ab7cpbRwNk",
+                    "maxWidth": 320,
+                    "name": "The whole coffee label drawn in chalk",
+                    "src": "asset:15b9bab060b9d548.webp",
+                    "type": "image",
+                    "width": "100%"
+                  },
+                  {
+                    "alignItems": "start",
+                    "children": [
+                      {
+                        "color": "$accent",
+                        "content": "3",
+                        "fontSize": "$heading",
+                        "id": "kgFcfjLo54",
+                        "type": "text"
+                      },
+                      {
+                        "color": "$text-primary",
+                        "content": "It starts from a tested pattern",
+                        "fontSize": "$heading",
+                        "id": "r1rVUL--YM",
+                        "minWidth": 0,
+                        "type": "text"
+                      }
+                    ],
+                    "gap": "$space-xs",
+                    "id": "3b6NL_c4o8",
+                    "layout": "horizontal",
+                    "minHeight": null,
+                    "name": "Step 3 heading",
+                    "padding": null,
+                    "type": "frame",
+                    "width": "100%"
+                  },
+                  {
+                    "color": "$text-secondary",
+                    "content": "11 web pages, 6 phone screens and 6 desktop-app screens, each scoring above 95 on framesmith's own checks.",
+                    "fontSize": "$body",
+                    "id": "ussKPBPK6x",
+                    "type": "text"
+                  }
+                ],
+                "gap": "$space-sm",
+                "id": "iwWlti6IZa",
+                "layout": "vertical",
+                "minWidth": 0,
+                "name": "Step 3",
+                "type": "frame",
+                "width": "100%"
+              },
+              {
+                "children": [
+                  {
+                    "id": "5llts-FG_A",
+                    "maxWidth": 320,
+                    "name": "The label half chalk and half finished, with a hot orange edge between",
+                    "src": "asset:0e3120b45efccb6b.webp",
+                    "type": "image",
+                    "width": "100%"
+                  },
+                  {
+                    "alignItems": "start",
+                    "children": [
+                      {
+                        "color": "$accent",
+                        "content": "4",
+                        "fontSize": "$heading",
+                        "id": "Iha3V_Innn",
+                        "type": "text"
+                      },
+                      {
+                        "color": "$text-primary",
+                        "content": "It passes the quality gate",
+                        "fontSize": "$heading",
+                        "id": "vMfzhTiYd_",
+                        "minWidth": 0,
+                        "type": "text"
+                      }
+                    ],
+                    "gap": "$space-xs",
+                    "id": "uPQaNNkRzl",
+                    "layout": "horizontal",
+                    "minHeight": null,
+                    "name": "Step 4 heading",
+                    "padding": null,
+                    "type": "frame",
+                    "width": "100%"
+                  },
+                  {
+                    "color": "$text-secondary",
+                    "content": "Contrast, spacing, empty and loading states, long text, and the signs of machine-made UI. The agent fixes what fails before it shows you anything.",
+                    "fontSize": "$body",
+                    "id": "Tt-IyYNBO-",
+                    "type": "text"
+                  }
+                ],
+                "gap": "$space-sm",
+                "id": "o8w1fNR6_T",
+                "layout": "vertical",
+                "minWidth": 0,
+                "name": "Step 4",
+                "type": "frame",
+                "width": "100%"
+              },
+              {
+                "children": [
+                  {
+                    "id": "0GIsA6HAAU",
+                    "maxWidth": 320,
+                    "name": "The finished label with an orange chalk tick",
+                    "src": "asset:17a71395dc03cd3b.webp",
+                    "type": "image",
+                    "width": "100%"
+                  },
+                  {
+                    "alignItems": "start",
+                    "children": [
+                      {
+                        "color": "$accent",
+                        "content": "5",
+                        "fontSize": "$heading",
+                        "id": "E1SOku-2vM",
+                        "type": "text"
+                      },
+                      {
+                        "color": "$text-primary",
+                        "content": "You\napprove it",
+                        "fontSize": "$heading",
+                        "id": "UXd805nwQG",
+                        "minWidth": 0,
+                        "type": "text"
+                      }
+                    ],
+                    "gap": "$space-xs",
+                    "id": "2mVD7rMG15",
+                    "layout": "horizontal",
+                    "minHeight": null,
+                    "name": "Step 5 heading",
+                    "padding": null,
+                    "type": "frame",
+                    "width": "100%"
+                  },
+                  {
+                    "color": "$text-secondary",
+                    "content": "Open the design in your browser, click what you'd change and leave a comment. The code starts when you say yes.",
+                    "fontSize": "$body",
+                    "id": "pLOVCLWcGw",
+                    "type": "text"
+                  }
+                ],
+                "gap": "$space-sm",
+                "id": "ytpEPTjM1J",
+                "layout": "vertical",
+                "minWidth": 0,
+                "name": "Step 5",
+                "type": "frame",
+                "width": "100%"
+              }
+            ],
+            "gap": "$space-lg",
+            "gridColumns": "repeat(auto-fit, minmax(200px, 1fr))",
+            "id": "oPKb3lrBl5",
+            "layout": "grid",
+            "name": "Steps",
+            "position": "relative",
+            "responsive": null,
+            "rowGap": 48,
+            "type": "frame",
+            "width": "100%",
+            "wrap": null
+          }
+        ],
+        "gap": "$space-3xl",
+        "id": "scDlOrXGY7",
+        "layout": "vertical",
+        "name": "How it works",
+        "padding": [
+          "$space-5xl",
+          "$space-4xl"
+        ],
+        "position": "relative",
+        "type": "frame",
+        "width": "100%"
+      },
+      {
+        "children": [
+          {
+            "height": "100%",
+            "id": "bLof_CTSb4",
+            "name": "Steel table",
+            "objectFit": "cover",
+            "position": "absolute",
+            "src": "asset:bf01cb89a5a1e78f.webp",
+            "type": "image",
+            "width": "100%",
+            "x": 0,
+            "y": 0
+          },
+          {
+            "alignItems": "end",
+            "children": [
+              {
+                "color": "$text-primary",
+                "content": "Three briefs, three different worlds",
+                "fontSize": "$title",
+                "id": "wvdFT_byK7",
+                "maxWidth": 620,
+                "name": "Proof heading",
+                "type": "text",
+                "width": "100%"
+              },
+              {
+                "color": "$text-secondary",
+                "content": "An agent built each of these on its own, from a brief of about 200 words. The products are test briefs, not real companies.",
+                "fontSize": "$lead",
+                "id": "siC6ONG3tv",
+                "maxWidth": 520,
+                "type": "text",
+                "width": "100%"
+              }
+            ],
+            "gap": "$space-2xl",
+            "gridColumns": 2,
+            "id": "rb5aJ_HjFQ",
+            "justifyContent": "space-between",
+            "layout": "grid",
+            "name": "Proof words",
+            "position": "relative",
+            "responsive": "stack",
+            "type": "frame",
+            "width": "100%"
+          },
+          {
+            "children": [
+              {
+                "id": "BbuxFxlNFX",
+                "name": "Cadence, a podcast editor: the left edge is still a chalk drawing, the rest is the finished dark green editor with lime waveforms",
+                "src": "asset:8fc141436f0b569a.webp",
+                "type": "image",
+                "width": "100%"
+              },
+              {
+                "children": [
+                  {
+                    "color": "$text-primary",
+                    "content": "Cadence, a podcast editor",
+                    "fontSize": "$heading",
+                    "id": "eFCAA5u0Xf",
+                    "type": "text"
+                  },
+                  {
+                    "color": "$text-secondary",
+                    "content": "Direction: the acoustic foam of a home recording closet. Everything is quiet except the voice.",
+                    "fontSize": "$body",
+                    "id": "SgouC00pB5",
+                    "type": "text"
+                  }
+                ],
+                "gap": "$space-2xs",
+                "id": "1YOA6ptn2M",
+                "layout": "vertical",
+                "name": "Cadence caption",
+                "type": "frame",
+                "width": "100%"
+              }
+            ],
+            "gap": "$space-md",
+            "id": "1_soxFu6gq",
+            "layout": "vertical",
+            "name": "Cadence",
+            "position": "relative",
+            "type": "frame",
+            "width": "100%"
+          },
+          {
+            "alignItems": "start",
+            "children": [
+              {
+                "children": [
+                  {
+                    "id": "Qj5MCp7Az7",
+                    "name": "Marrow, a coffee shop's product page with a stencilled sack label: the left is finished, the right is still chalk",
+                    "src": "asset:d032dffe46c55c33.webp",
+                    "type": "image",
+                    "width": "100%"
+                  },
+                  {
+                    "children": [
+                      {
+                        "color": "$text-primary",
+                        "content": "Marrow, a coffee roaster's shop",
+                        "fontSize": "$heading",
+                        "id": "yvyM6aWEZe",
+                        "type": "text"
+                      },
+                      {
+                        "color": "$text-secondary",
+                        "content": "Direction: the jute sack green coffee ships in. The product page is a stencilled origin label.",
+                        "fontSize": "$body",
+                        "id": "BG30nT_Zn1",
+                        "type": "text"
+                      }
+                    ],
+                    "gap": "$space-2xs",
+                    "id": "CDET7RD2WF",
+                    "layout": "vertical",
+                    "name": "Marrow caption",
+                    "type": "frame",
+                    "width": "100%"
+                  }
+                ],
+                "gap": "$space-md",
+                "id": "mWSn_vs_HF",
+                "layout": "vertical",
+                "name": "Marrow",
+                "type": "frame",
+                "width": "100%"
+              },
+              {
+                "children": [
+                  {
+                    "id": "Hae6VCMbgp",
+                    "name": "Tandem's empty and loading states on two phones, each with its lower edge still in chalk",
+                    "src": "asset:28bacb732225ec78.webp",
+                    "type": "image",
+                    "width": "100%"
+                  },
+                  {
+                    "children": [
+                      {
+                        "color": "$text-primary",
+                        "content": "Tandem, a shared grocery list",
+                        "fontSize": "$heading",
+                        "id": "oZflX62XmE",
+                        "type": "text"
+                      },
+                      {
+                        "color": "$text-secondary",
+                        "content": "Direction: the red hand basket. It fills as you pick things up, and its empty and loading states are designed too.",
+                        "fontSize": "$body",
+                        "id": "9AooGE0Cjz",
+                        "type": "text"
+                      }
+                    ],
+                    "gap": "$space-2xs",
+                    "id": "L-dbv78J5v",
+                    "layout": "vertical",
+                    "name": "Tandem caption",
+                    "padding": [
+                      0,
+                      0,
+                      0,
+                      "$space-xs"
+                    ],
+                    "type": "frame",
+                    "width": "100%"
+                  }
+                ],
+                "gap": "$space-md",
+                "id": "qTkiZyKFv_",
+                "layout": "vertical",
+                "maxWidth": "100%",
+                "name": "Tandem",
+                "type": "frame",
+                "width": "100%"
+              }
+            ],
+            "gap": "$space-2xl",
+            "gridColumns": [
+              "1.5595fr",
+              "1fr"
+            ],
+            "id": "SIGu-9cgKy",
+            "justifyContent": "space-between",
+            "layout": "grid",
+            "name": "Marrow and Tandem",
+            "position": "relative",
+            "responsive": "stack",
+            "type": "frame",
+            "width": "100%"
+          },
+          {
+            "alignItems": "center",
+            "children": [
+              {
+                "color": "$text-primary",
+                "content": "This page was designed in framesmith. See its canvas.",
+                "fontSize": "$lead",
+                "fontWeight": 600,
+                "id": "dUaNNnAWnW",
+                "links": [
+                  {
+                    "end": 52,
+                    "start": 38
+                  }
+                ],
+                "name": "This page",
+                "type": "text"
+              },
+              {
+                "color": "$text-primary",
+                "fontSize": "$body",
+                "icon": "arrow-up-right",
+                "iconPosition": "trailing",
+                "id": "4Ojduz33-D",
+                "label": "See how each one was made",
+                "maxWidth": "100%",
+                "minWidth": 0,
+                "type": "link"
+              }
+            ],
+            "gap": "$space-lg",
+            "id": "XffyTFBrEa",
+            "justifyContent": "space-between",
+            "layout": "horizontal",
+            "name": "Proof links",
+            "position": "relative",
+            "responsive": "stack",
+            "type": "frame",
+            "width": "100%",
+            "wrap": true
+          }
+        ],
+        "fill": "$bg-deep",
+        "gap": "$space-3xl",
+        "id": "tUhn_IkVr7",
+        "layout": "vertical",
+        "name": "Proof",
+        "padding": [
+          "$space-5xl",
+          "$space-4xl"
+        ],
+        "position": "relative",
+        "type": "frame",
+        "width": "100%"
+      },
+      {
+        "alignItems": "center",
+        "children": [
+          {
+            "height": "100%",
+            "id": "C0Qr9j-2_J",
+            "name": "Steel table",
+            "objectFit": "cover",
+            "position": "absolute",
+            "src": "asset:a2627584d36595b4.webp",
+            "type": "image",
+            "width": "100%",
+            "x": 0,
+            "y": 0
+          },
+          {
+            "id": "oMjWZ3-wcr",
+            "maxWidth": 760,
+            "name": "framesmith's viewer reviewing this very page: a comment is pinned to the headline; the lower edge is still in chalk",
+            "position": "relative",
+            "src": "asset:1630de624c49c048.webp",
+            "type": "image",
+            "width": "100%"
+          },
+          {
+            "children": [
+              {
+                "color": "$text-primary",
+                "content": "Review the screen, not the pull request",
+                "fontSize": "$title",
+                "id": "JhlI_Q_nAu",
+                "name": "Team heading",
+                "type": "text"
+              },
+              {
+                "color": "$text-secondary",
+                "content": "Product people can say what's wrong while it is still a design. Sit down with the developer, or open your own copy of the repo with framesmith installed, and look at the screen in the browser.",
+                "fontSize": "$body",
+                "id": "MHigAC-9jj",
+                "type": "text"
+              },
+              {
+                "color": "$text-secondary",
+                "content": "Press Comment, click the part you mean and write what you'd change. The comment is saved with the design, and the agent fixes it and replies.",
+                "fontSize": "$body",
+                "id": "3pQe7m92Ts",
+                "type": "text"
+              }
+            ],
+            "gap": "$space-lg",
+            "id": "EN6OkEAxjs",
+            "layout": "vertical",
+            "maxWidth": 420,
+            "name": "Team words",
+            "position": "relative",
+            "type": "frame",
+            "width": "100%"
+          }
+        ],
+        "gap": "$space-3xl",
+        "id": "PVF8zXnXHd",
+        "justifyContent": "space-between",
+        "layout": "horizontal",
+        "name": "For your team",
+        "padding": [
+          "$space-5xl",
+          "$space-4xl"
+        ],
+        "position": "relative",
+        "responsive": "stack",
+        "type": "frame",
+        "width": "100%"
+      },
+      {
+        "alignItems": "center",
+        "children": [
+          {
+            "height": "100%",
+            "id": "0xTItU9678",
+            "name": "Steel table",
+            "objectFit": "cover",
+            "position": "absolute",
+            "src": "asset:5138521e8503a46d.webp",
+            "type": "image",
+            "width": "100%",
+            "x": 0,
+            "y": 0
+          },
+          {
+            "children": [
+              {
+                "color": "$text-primary",
+                "content": "Nothing to lock you in",
+                "fontSize": "$title",
+                "id": "Wz1PqqFiZt",
+                "maxWidth": 580,
+                "name": "Trust heading",
+                "type": "text",
+                "width": "100%"
+              },
+              {
+                "id": "GLINho4crU",
+                "maxWidth": 520,
+                "name": "Three files drawn in chalk: two code files and, between them in orange, home.json, the design",
+                "src": "asset:6ada686d0fb4a21b.webp",
+                "type": "image",
+                "width": "100%"
+              }
+            ],
+            "gap": "$space-xl",
+            "id": "wtJ7ZCEmA6",
+            "layout": "vertical",
+            "maxWidth": 580,
+            "name": "Trust words",
+            "position": "relative",
+            "type": "frame",
+            "width": "100%"
+          },
+          {
+            "children": [
+              {
+                "height": 9,
+                "id": "1P4mY_-dxG",
+                "name": "Chalk line 1",
+                "objectFit": "cover",
+                "src": "asset:6362791e41d169df.webp",
+                "type": "image",
+                "width": "100%"
+              },
+              {
+                "children": [
+                  {
+                    "color": "$text-primary",
+                    "content": "Open source",
+                    "fontSize": "$heading",
+                    "id": "M-n9_MNwgh",
+                    "type": "text"
+                  },
+                  {
+                    "color": "$text-secondary",
+                    "content": "MIT licensed. Read every line on GitHub.",
+                    "fontSize": "$body",
+                    "id": "wGFi-9z0YI",
+                    "type": "text"
+                  }
+                ],
+                "gap": "$space-2xs",
+                "id": "T6AzNo0y6B",
+                "layout": "vertical",
+                "name": "Reason 1",
+                "type": "frame",
+                "width": "100%"
+              },
+              {
+                "height": 9,
+                "id": "g29y8UonIe",
+                "name": "Chalk line 2",
+                "objectFit": "cover",
+                "src": "asset:6362791e41d169df.webp",
+                "type": "image",
+                "width": "100%"
+              },
+              {
+                "children": [
+                  {
+                    "color": "$text-primary",
+                    "content": "Your designs can live in your repo",
+                    "fontSize": "$heading",
+                    "id": "p3Il_PWLkP",
+                    "type": "text"
+                  },
+                  {
+                    "color": "$text-secondary",
+                    "content": "Each one is a JSON file next to your code, and it shows up in your diffs.",
+                    "fontSize": "$body",
+                    "id": "vWNtYTiBdX",
+                    "type": "text"
+                  }
+                ],
+                "gap": "$space-2xs",
+                "id": "t7FAwyDibG",
+                "layout": "vertical",
+                "name": "Reason 2",
+                "type": "frame",
+                "width": "100%"
+              },
+              {
+                "height": 9,
+                "id": "vQagYSJ2xi",
+                "name": "Chalk line 3",
+                "objectFit": "cover",
+                "src": "asset:6362791e41d169df.webp",
+                "type": "image",
+                "width": "100%"
+              },
+              {
+                "children": [
+                  {
+                    "color": "$text-primary",
+                    "content": "Works with your client",
+                    "fontSize": "$heading",
+                    "id": "bF7fpngvqZ",
+                    "type": "text"
+                  },
+                  {
+                    "color": "$text-secondary",
+                    "content": "Claude Code, Codex, Cursor, Windsurf, VS Code, Claude Desktop, Gemini CLI, Zed, and any other client that runs MCP servers.",
+                    "fontSize": "$body",
+                    "id": "ogsBmhqcFv",
+                    "type": "text"
+                  }
+                ],
+                "gap": "$space-2xs",
+                "id": "-YRZ25xVL2",
+                "layout": "vertical",
+                "name": "Reason 3",
+                "type": "frame",
+                "width": "100%"
+              }
+            ],
+            "gap": "$space-lg",
+            "id": "kM-L6mahTS",
+            "layout": "vertical",
+            "maxWidth": 600,
+            "name": "Reasons",
+            "position": "relative",
+            "type": "frame",
+            "width": "100%"
+          }
+        ],
+        "fill": "$bg-deep",
+        "gap": "$space-3xl",
+        "id": "JVICbD2pqX",
+        "justifyContent": "space-between",
+        "layout": "horizontal",
+        "name": "Why trust it",
+        "padding": [
+          "$space-4xl",
+          "$space-4xl"
+        ],
+        "position": "relative",
+        "responsive": "stack",
+        "type": "frame",
+        "width": "100%"
+      },
+      {
+        "alignItems": "start",
+        "children": [
+          {
+            "height": "100%",
+            "id": "frnu6ly6-C",
+            "name": "Steel table",
+            "objectFit": "cover",
+            "position": "absolute",
+            "src": "asset:a2627584d36595b4.webp",
+            "type": "image",
+            "width": "100%",
+            "x": 0,
+            "y": 0
+          },
+          {
+            "alignItems": "center",
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "color": "$text-on-hot",
+                        "content": "Design the next screen first",
+                        "fontSize": "$display",
+                        "id": "SkXRGkENik",
+                        "letterSpacing": -1,
+                        "name": "Install heading",
+                        "type": "text"
+                      },
+                      {
+                        "height": "100%",
+                        "id": "Cx3Zr9Adca",
+                        "name": "Chalk grain",
+                        "objectFit": "cover",
+                        "position": "absolute",
+                        "src": "asset:34c338ac84abd48f.webp",
+                        "type": "image",
+                        "width": "100%",
+                        "x": 0,
+                        "y": 0
+                      }
+                    ],
+                    "id": "yw7TGyYSSw",
+                    "layout": "vertical",
+                    "name": "Chalk closing headline",
+                    "position": "relative",
+                    "type": "frame",
+                    "width": "100%"
+                  },
+                  {
+                    "alignItems": "center",
+                    "children": [
+                      {
+                        "color": "$text-primary",
+                        "content": "npx framesmith install",
+                        "fontSize": "$command",
+                        "id": "WDj9YS6VS1",
+                        "minWidth": 0,
+                        "name": "Command",
+                        "type": "text"
+                      },
+                      {
+                        "color": "$text-on-hot",
+                        "cornerRadius": "$radius-sm",
+                        "fill": "$text-primary",
+                        "icon": "copy",
+                        "id": "Tj8qZxyW_S",
+                        "label": "Copy",
+                        "name": "Copy button",
+                        "size": "lg",
+                        "type": "button"
+                      }
+                    ],
+                    "fill": "$text-on-hot",
+                    "gap": "$space-md",
+                    "id": "1-L88rI_6g",
+                    "justifyContent": "space-between",
+                    "layout": "horizontal",
+                    "maxWidth": 560,
+                    "name": "Install command again",
+                    "padding": [
+                      "$space-md",
+                      "$space-md",
+                      "$space-md",
+                      "$space-lg"
+                    ],
+                    "responsive": "wrap",
+                    "type": "frame",
+                    "width": "100%",
+                    "wrap": true
+                  },
+                  {
+                    "children": [
+                      {
+                        "color": "$text-on-hot",
+                        "content": "Restart your client, then ask:",
+                        "fontSize": "$body",
+                        "id": "MS_abib6SL",
+                        "type": "text"
+                      },
+                      {
+                        "color": "$text-on-hot",
+                        "content": "Use framesmith to design the home screen of my app.",
+                        "fontSize": "$lead",
+                        "fontWeight": 600,
+                        "id": "fuyiwbgSmy",
+                        "type": "text"
+                      }
+                    ],
+                    "gap": "$space-2xs",
+                    "id": "W39_YfW7gi",
+                    "layout": "vertical",
+                    "name": "What happens next again",
+                    "type": "frame",
+                    "width": "100%"
+                  },
+                  {
+                    "alignItems": "center",
+                    "children": [
+                      {
+                        "color": "$text-on-hot",
+                        "cornerRadius": "$radius-sm",
+                        "fill": "$accent",
+                        "id": "eGxB_KNq5o",
+                        "label": "Add to Cursor",
+                        "stroke": "$text-on-hot",
+                        "type": "button",
+                        "variant": "secondary"
+                      },
+                      {
+                        "color": "$text-on-hot",
+                        "cornerRadius": "$radius-sm",
+                        "fill": "$accent",
+                        "id": "WXlo9eCGZ3",
+                        "label": "Add to VS Code",
+                        "stroke": "$text-on-hot",
+                        "type": "button",
+                        "variant": "secondary"
+                      },
+                      {
+                        "color": "$text-on-hot",
+                        "fontSize": "$body",
+                        "icon": "arrow-up-right",
+                        "iconPosition": "trailing",
+                        "id": "WfZA3bGowa",
+                        "label": "Every other way to install",
+                        "type": "link"
+                      }
+                    ],
+                    "gap": "$space-md",
+                    "id": "o4DKv9Fi59",
+                    "layout": "horizontal",
+                    "name": "Other ways in again",
+                    "responsive": "wrap",
+                    "type": "frame",
+                    "width": "100%"
+                  },
+                  {
+                    "color": "$text-on-hot",
+                    "content": "Needs Node 22.12 or newer.\nIt backs up your config files and changes only its own entry.",
+                    "fontSize": "$label",
+                    "id": "H6k5XneQl1",
+                    "type": "text"
+                  }
+                ],
+                "gap": "$space-lg",
+                "id": "CAObmJ7Osw",
+                "layout": "vertical",
+                "maxWidth": "100%",
+                "name": "Install words",
+                "type": "frame",
+                "width": 580
+              },
+              {
+                "id": "-jsuF3bIUb",
+                "maxWidth": "100%",
+                "name": "The next screen, a support dashboard, drawn in dark chalk and waiting to be made",
+                "src": "asset:0a4a3cce6fca54b1.webp",
+                "type": "image",
+                "width": 440
+              }
+            ],
+            "fill": "$accent",
+            "gap": "$space-3xl",
+            "gridColumns": null,
+            "id": "QRSbusmNAa",
+            "justifyContent": "space-between",
+            "layout": "horizontal",
+            "maxWidth": "96%",
+            "name": "Hot plate on the table",
+            "padding": [
+              "$space-4xl",
+              "$space-2xl",
+              "$space-4xl",
+              "$space-4xl"
+            ],
+            "position": "relative",
+            "responsive": "wrap",
+            "type": "frame",
+            "width": 1238,
+            "wrap": true
+          },
+          {
+            "fill": "$accent",
+            "height": 84,
+            "id": "-Uhu2LzkaY",
+            "name": "Bar end",
+            "position": "absolute",
+            "type": "rectangle",
+            "width": 60,
+            "x": 1236,
+            "y": 340
+          },
+          {
+            "height": 132,
+            "id": "1nSkJji_ZL",
+            "maxWidth": 330,
+            "name": "Tongs holding the hot plate",
+            "position": "absolute",
+            "src": "asset:a5d4c9d42fd57fba.webp",
+            "type": "image",
+            "width": 330,
+            "x": 1234,
+            "y": 316
+          }
+        ],
+        "fill": "$bg-deep",
+        "gap": 0,
+        "gridColumns": null,
+        "id": "IYfVAGaBiW",
+        "justifyContent": "space-between",
+        "layout": "vertical",
+        "name": "Install",
+        "overflow": "hidden",
+        "padding": [
+          "$space-4xl",
+          0
+        ],
+        "position": "relative",
+        "responsive": "stack",
+        "type": "frame",
+        "width": "100%"
+      },
+      {
+        "componentId": "cmp-footer",
+        "id": "KqRStBODTp",
+        "name": "Footer",
+        "type": "instance"
+      }
+    ],
+    "fill": "$bg-primary",
+    "gap": 0,
+    "height": 900,
+    "id": "1NZzK0lJZh",
+    "layout": "vertical",
+    "name": "Document",
+    "type": "document",
+    "width": 1440
+  },
+  "variables": {}
+}

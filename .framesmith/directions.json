@@ -1,0 +1,118 @@
+{
+  "repo-proj-J7yoG-DO": {
+    "at": "2026-12-15T14:07:00.083Z",
+    "candidates": [
+      {
+        "firstScreen": "Dark steel table, the headline in tall condensed chalk lettering, the install command as the one hot bar, and Tandem's screen sitting half finished, half chalk outline",
+        "name": "Chalk on steel",
+        "palette": {
+          "accent": "#FF5B22",
+          "ground": "#22292C",
+          "ink": "#EFF2EC",
+          "strategy": "drenched"
+        },
+        "refuses": "The near-black developer-tool page with a neon accent, a glow and a fake terminal window",
+        "signature": "Screens drawn life-size in chalk line on the steel, with the finished screen laid exactly over its own drawing and one hot orange edge",
+        "thesis": "Draw it full size and agree on the line, because hot metal is slow to undo.",
+        "type": {
+          "body": "Hanken Grotesk",
+          "display": "Saira Condensed"
+        },
+        "world": "The steel layout table in a smithy, where the smith draws the piece full size in chalk before heating any iron"
+      },
+      {
+        "firstScreen": "The head of the ticket across the full width: a huge condensed headline, the command in a ruled box, the first hole punched, and Tandem's screen clipped to the card",
+        "name": "Job ticket",
+        "palette": {
+          "accent": "#9E1B0A",
+          "ground": "#F7C325",
+          "ink": "#1C170C",
+          "strategy": "one-colour"
+        },
+        "refuses": "The white page with three feature cards, rounded icons and a centred headline",
+        "signature": "One long yellow ticket that is the whole page: ruled boxes, station numbers and punched holes that fill in as you scroll, with the install command on the tear-off stub",
+        "thesis": "Nothing moves to the next station until this one is punched, and the last punch is yours.",
+        "type": {
+          "body": "Sofia Sans",
+          "display": "Sofia Sans Extra Condensed"
+        },
+        "world": "The card that travels with a job through a workshop and gets punched at every station before the work can leave"
+      },
+      {
+        "firstScreen": "A pale green shop wall with the headline at left and Tandem's screen held by two huge mismatched moulding corners, with more samples hanging along the edge",
+        "name": "Corner samples",
+        "palette": {
+          "accent": "#B4321A",
+          "ground": "#D5DFD9",
+          "ink": "#16211C",
+          "strategy": "several"
+        },
+        "refuses": "Screenshots floating at an angle inside glossy laptop and browser frames",
+        "signature": "Oversized L-shaped moulding corners in red, ochre, bottle green and black that hold every screen on the page, echoing the corner brackets in framesmith's own mark",
+        "thesis": "You hold the frame up to the picture and choose before anyone cuts.",
+        "type": {
+          "body": "Albert Sans",
+          "display": "Schibsted Grotesk"
+        },
+        "world": "The wall of moulding corner samples in a picture framer's shop, held against the picture to choose the frame before any wood is cut"
+      },
+      {
+        "firstScreen": "Cool silver-grey ground, a solid slab headline, the command engraved in a plain bar, and five hallmarks struck under Tandem's screen, the last one still blank",
+        "name": "Hallmark",
+        "palette": {
+          "accent": "#0B5C73",
+          "ground": "#D3D8DC",
+          "ink": "#14181B",
+          "strategy": "quiet"
+        },
+        "refuses": "The trust section made of invented metrics, grey customer logos and star ratings",
+        "signature": "A row of large punched marks in shaped cartouches, one struck for each step the design passes, ending with your approval mark",
+        "thesis": "Every piece is tested before it is stamped, and the marks tell you who made it and that it passed.",
+        "type": {
+          "body": "Public Sans",
+          "display": "Zilla Slab"
+        },
+        "world": "The assay office, where a smith's silver is tested and only then struck with its row of small punched marks"
+      },
+      {
+        "firstScreen": "The deep green mat edge to edge with its yellow ruler, the headline printed on it, the command on a strip of cut paper, and Tandem's screen trimmed and laid beside its offcuts",
+        "name": "Cutting mat",
+        "palette": {
+          "accent": "#FFD84A",
+          "ground": "#0E5A46",
+          "ink": "#EDF7EF",
+          "strategy": "drenched"
+        },
+        "refuses": "The pale grid-paper background used as decoration behind ordinary cards",
+        "signature": "The mat itself: yellow printed rulers running down the page edges and real cut-paper screens laid on it with square trimmed corners and offcuts beside them",
+        "thesis": "Cut it in paper first, while moving a button still takes a second.",
+        "type": {
+          "body": "Red Hat Text",
+          "display": "Red Hat Display"
+        },
+        "world": "The green self-healing cutting mat on a studio bench, printed with rulers and angles, where paper mock-ups get trimmed and moved around"
+      },
+      {
+        "firstScreen": "A pink form with a red serial number, the headline typed in carbon blue, the command in the form's main box, and Tandem's screen on the top sheet with the code sheet peeking out beneath",
+        "name": "Carbon copy",
+        "palette": {
+          "accent": "#B3122B",
+          "ground": "#F6C9D2",
+          "ink": "#13305A",
+          "strategy": "several"
+        },
+        "refuses": "The soft pastel startup page with blobs, pill buttons and friendly illustrations",
+        "signature": "Stacked sheets in pink, canary and white with offset edges: the design on the top sheet, the code on the one below, and one signature showing on both",
+        "thesis": "Sign the design on top and the code sheet underneath gets the same line.",
+        "type": {
+          "body": "IBM Plex Sans",
+          "display": "IBM Plex Sans Condensed"
+        },
+        "world": "The pink carbon-copy approval form, where your signature on the top sheet presses through to the sheet underneath"
+      }
+    ],
+    "chosen": 0,
+    "chosenBy": "user",
+    "seed": "691c13975a85196a"
+  }
+}

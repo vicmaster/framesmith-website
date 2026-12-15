@@ -1,0 +1,30 @@
+[
+  {
+    "at": "2026-12-15T14:12:53.244Z",
+    "axes": {
+      "alignment": "centered",
+      "density": "airy",
+      "heroTreatment": "marquee",
+      "rhythm": "uniform"
+    },
+    "canvasId": "QYIZaMg9A8",
+    "canvasName": "Home",
+    "direction": "691c13975a85196a",
+    "purpose": "marketing",
+    "structure": "marquee-hero"
+  },
+  {
+    "at": "2026-12-15T14:18:29.520Z",
+    "axes": {
+      "alignment": "centered",
+      "density": "airy",
+      "heroTreatment": "none",
+      "rhythm": "uniform"
+    },
+    "canvasId": "4o7SF7lfqv",
+    "canvasName": "Not found",
+    "direction": "691c13975a85196a",
+    "purpose": "product",
+    "structure": "onboarding"
+  }
+]

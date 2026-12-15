@@ -2,6 +2,235 @@
   "boundAt": "2026-12-15T13:38:44.205Z",
   "projects": [
     {
+      "designSystem": {
+        "colors": {
+          "accent": "#FF5B22",
+          "accent-tint": "#4A2A1E",
+          "bg-deep": "#1A2022",
+          "bg-elevated": "#384347",
+          "bg-primary": "#22292C",
+          "bg-surface": "#2D363A",
+          "border": "#4B585C",
+          "border-strong": "#8C999B",
+          "chart-1": "#D15229",
+          "chart-2": "#9A7D00",
+          "chart-3": "#139A3D",
+          "chart-4": "#00929B",
+          "chart-5": "#357EE3",
+          "chart-6": "#CF4A6D",
+          "danger": "#FF9A8C",
+          "danger-tint": "#472622",
+          "focus-ring": "#FF5B22",
+          "mark-ground": "#171411",
+          "mark-letter": "#F4EEE6",
+          "neutral-100": "#DCE2DF",
+          "neutral-200": "#B9C3C2",
+          "neutral-300": "#A2AEAF",
+          "neutral-400": "#8C999B",
+          "neutral-50": "#EFF2EC",
+          "neutral-500": "#6B797C",
+          "neutral-600": "#4B585C",
+          "neutral-700": "#384347",
+          "neutral-800": "#2D363A",
+          "neutral-900": "#1A2022",
+          "neutral-tint": "#384347",
+          "primary-100": "#FFE9E2",
+          "primary-200": "#FFC7B6",
+          "primary-300": "#FFA286",
+          "primary-400": "#FF784F",
+          "primary-50": "#FFF4F1",
+          "primary-500": "#F34F0E",
+          "primary-600": "#D03F00",
+          "primary-700": "#AC3300",
+          "primary-800": "#8A2700",
+          "primary-900": "#691C00",
+          "success": "#6CC58A",
+          "success-tint": "#203A2B",
+          "text-on-hot": "#1A2022",
+          "text-primary": "#EFF2EC",
+          "text-secondary": "#B9C3C2",
+          "warning": "#E0B25E",
+          "warning-tint": "#3D321C"
+        },
+        "elevation": {
+          "flat": [
+            {
+              "blur": 2,
+              "color": "rgba(16, 24, 40, 0.05)",
+              "spread": 0,
+              "x": 0,
+              "y": 1
+            }
+          ],
+          "floating": [
+            {
+              "blur": 6,
+              "color": "rgba(16, 24, 40, 0.06)",
+              "spread": -2,
+              "x": 0,
+              "y": 4
+            },
+            {
+              "blur": 16,
+              "color": "rgba(16, 24, 40, 0.11)",
+              "spread": -4,
+              "x": 0,
+              "y": 12
+            }
+          ],
+          "overlay": [
+            {
+              "blur": 10,
+              "color": "rgba(16, 24, 40, 0.06)",
+              "spread": -4,
+              "x": 0,
+              "y": 8
+            },
+            {
+              "blur": 25,
+              "color": "rgba(16, 24, 40, 0.14)",
+              "spread": -5,
+              "x": 0,
+              "y": 20
+            }
+          ],
+          "raised": [
+            {
+              "blur": 2,
+              "color": "rgba(16, 24, 40, 0.06)",
+              "spread": 0,
+              "x": 0,
+              "y": 1
+            },
+            {
+              "blur": 4,
+              "color": "rgba(16, 24, 40, 0.08)",
+              "spread": -1,
+              "x": 0,
+              "y": 2
+            }
+          ]
+        },
+        "motion": {
+          "base": {
+            "duration": 180,
+            "easing": "cubic-bezier(0.2, 0, 0, 1)"
+          },
+          "fast": {
+            "duration": 120,
+            "easing": "cubic-bezier(0.2, 0, 0, 1)"
+          },
+          "slow": {
+            "duration": 260,
+            "easing": "cubic-bezier(0.2, 0, 0, 1)"
+          }
+        },
+        "radius": {
+          "radius-lg": 8,
+          "radius-md": 4,
+          "radius-sm": 2
+        },
+        "spacing": {
+          "space-2xl": 48,
+          "space-2xs": 4,
+          "space-3xl": 64,
+          "space-3xs": 2,
+          "space-4xl": 96,
+          "space-5xl": 128,
+          "space-lg": 24,
+          "space-md": 16,
+          "space-sm": 12,
+          "space-xl": 32,
+          "space-xs": 8
+        },
+        "state": {
+          "disabledContainer": 0.12,
+          "disabledContent": 0.38,
+          "focus": 0.1,
+          "hover": 0.08,
+          "pressed": 0.1
+        },
+        "typography": {
+          "body": {
+            "fontFamily": "Hanken Grotesk",
+            "fontSize": 18,
+            "lineHeight": 1.5
+          },
+          "caption": {
+            "fontFamily": "Hanken Grotesk",
+            "fontSize": 15,
+            "lineHeight": 1.5
+          },
+          "command": {
+            "fontFamily": "mono",
+            "fontSize": 22,
+            "fontWeight": 600,
+            "lineHeight": 1.2
+          },
+          "display": {
+            "fontFamily": "Saira Condensed",
+            "fontSize": 104,
+            "fontWeight": 600,
+            "lineHeight": 0.96,
+            "letterSpacing": -1
+          },
+          "heading": {
+            "fontFamily": "Saira Condensed",
+            "fontSize": 32,
+            "fontWeight": 600,
+            "lineHeight": 1.15,
+            "letterSpacing": -0.5
+          },
+          "label": {
+            "fontFamily": "Hanken Grotesk",
+            "fontSize": 15,
+            "fontWeight": 500,
+            "lineHeight": 1.4
+          },
+          "lead": {
+            "fontFamily": "Hanken Grotesk",
+            "fontSize": 22,
+            "lineHeight": 1.45
+          },
+          "text-2xl": {
+            "fontSize": 31,
+            "letterSpacing": -0.5,
+            "lineHeight": 1.2
+          },
+          "text-3xl": {
+            "fontSize": 39,
+            "letterSpacing": -0.5,
+            "lineHeight": 1.2
+          },
+          "text-base": {
+            "fontSize": 16,
+            "lineHeight": 1.5
+          },
+          "text-lg": {
+            "fontSize": 20,
+            "lineHeight": 1.35
+          },
+          "text-sm": {
+            "fontSize": 13,
+            "lineHeight": 1.5
+          },
+          "text-xl": {
+            "fontSize": 25,
+            "lineHeight": 1.35
+          },
+          "text-xs": {
+            "fontSize": 11,
+            "lineHeight": 1.5
+          },
+          "title": {
+            "fontFamily": "Saira Condensed",
+            "fontSize": 68,
+            "fontWeight": 600,
+            "lineHeight": 1.02,
+            "letterSpacing": -1
+          }
+        }
+      },
       "dir": "site",
       "id": "repo-proj-J7yoG-DO",
       "name": "Site"
