@@ -269,7 +269,7 @@ All of these targets are judgement. They are reviewed after four weeks of real d
 - Fonts from the direction, self-hosted.
 - `.nvmrc` pins Node 24, which meets Astro's minimum (22.23.4) and matches Cloudflare's build image.
 
-**Hosting.** `wrangler.jsonc` describes a Worker with only static assets: `assets.directory` is `./dist` and `not_found_handling` is `404-page`. An empty `previews` block turns PR previews on. Cloudflare's Workers Builds is connected to this repo only. It runs `npm run build`, then `npx wrangler deploy` on master and `npx wrangler preview` on other branches. `public/_headers` holds the `noindex` rule for workers.dev, long caching for hashed files, and basic security headers.
+**Hosting.** `wrangler.jsonc` describes a Worker with only static assets: `assets.directory` is `./dist` and `not_found_handling` is `404-page`. An empty `previews` block turns PR previews on. Cloudflare's Workers Builds is connected to this repo only. It runs `npm run build`, then `npx wrangler deploy` on master and `npx wrangler preview` on other branches. `public/_headers` holds the `noindex` rule for workers.dev and basic security headers. Caching is Cloudflare's default, which checks for a new version each time: a longer rule would also make browsers keep a 404 they get while a version is going live.
 
 **CI.** `.github/workflows/ci.yml`, with framesmith pinned to 2.9.0 for `verify` and `check-drift`.
 

@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test';
+import { analytics } from '../src/analytics';
 
 type Counted = { event: string; data?: Record<string, string> };
 
@@ -15,8 +16,19 @@ test.beforeEach(async ({ context }) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
 });
 
+test('counts framesmith.dev only, and leaves search terms out', async ({ page }) => {
+  await page.route(analytics.script, (route) => route.fulfill({ contentType: 'text/javascript', body: '' }));
+  await page.goto('/');
+  const script = page.locator(`script[src="${analytics.script}"]`);
+
+  await expect(script).toHaveAttribute('data-website-id', analytics.websiteId);
+  await expect(script).toHaveAttribute('data-domains', 'framesmith.dev');
+  await expect(script).toHaveAttribute('data-exclude-search', 'true');
+});
+
 test.describe('with the analytics script', () => {
   test.beforeEach(async ({ page }) => {
+    await page.route(analytics.script, (route) => route.fulfill({ contentType: 'text/javascript', body: '' }));
     await page.addInitScript(() => {
       window.counted = [];
       window.umami = { track: (event, data) => void window.counted.push({ event, data }) };
@@ -66,7 +78,7 @@ for (const [name, umami] of [
   ['is broken', 'throws'],
 ] as const) {
   test(`copying works when the analytics script ${name}`, async ({ page }) => {
-    await page.route('https://cloud.umami.is/**', (route) => route.abort());
+    await page.route(analytics.script, (route) => route.abort());
     if (umami) {
       await page.addInitScript(() => {
         window.umami = {

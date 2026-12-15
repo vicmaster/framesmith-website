@@ -8,7 +8,5 @@ https://:worker.:account.workers.dev/*
   Referrer-Policy: strict-origin-when-cross-origin
   X-Content-Type-Options: nosniff
 
-# These file names change when their content does.
-/_astro/*
-  ! Cache-Control
-  Cache-Control: public, max-age=31536000, immutable
+# No long caching for /_astro/*, even though its file names change with their content. The rule would also
+# cover a 404, and a browser that asks for a new file while a version is going live would keep that 404.

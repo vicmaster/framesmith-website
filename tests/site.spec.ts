@@ -110,3 +110,27 @@ test('keeps the 404 out of search engines', async ({ page }) => {
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'noindex');
   await expect(page.locator('link[rel="canonical"]')).toHaveCount(0);
 });
+
+test('never lets a browser keep a missing file', async ({ request }) => {
+  for (const path of ['/_astro/not-there.webp', '/not-there']) {
+    const response = await request.get(path);
+
+    expect(response.status()).toBe(404);
+    expect(response.headers()['cache-control'] ?? '', path).not.toMatch(/immutable|max-age=[1-9]/);
+  }
+});
+
+test('has no broken pictures', async ({ page }) => {
+  for (const { path } of pages) {
+    await page.goto(path);
+
+    const broken = await page.evaluate(async () => {
+      for (const image of document.images) image.loading = 'eager';
+      const results = await Promise.allSettled([...document.images].map((image) => image.decode()));
+
+      return [...document.images].filter((image, index) => results[index].status === 'rejected' && getComputedStyle(image).display !== 'none').map((image) => image.currentSrc);
+    });
+
+    expect(broken, path).toEqual([]);
+  }
+});
