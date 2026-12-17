@@ -182,58 +182,9 @@
     }
   },
   "createdAt": "2026-12-15T14:40:00.295Z",
-  "fonts": [
-    {
-      "family": "Saira Condensed",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJROQgErUN8XuHNEtX81i9TmEkrvoutF2o-Srg.woff2",
-      "weight": "400"
-    },
-    {
-      "family": "Saira Condensed",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnUchQ962fhC61Hg.woff2",
-      "weight": "500"
-    },
-    {
-      "family": "Saira Condensed",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnfc9Q962fhC61Hg.woff2",
-      "weight": "600"
-    },
-    {
-      "family": "Saira Condensed",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnGc5Q962fhC61Hg.woff2",
-      "weight": "700"
-    },
-    {
-      "family": "Hanken Grotesk",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
-      "weight": "400"
-    },
-    {
-      "family": "Hanken Grotesk",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
-      "weight": "500"
-    },
-    {
-      "family": "Hanken Grotesk",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
-      "weight": "600"
-    },
-    {
-      "family": "Hanken Grotesk",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
-      "weight": "700"
-    }
-  ],
+  "fonts": [],
   "id": "tefAMw3ya1",
-  "lastModified": "2026-12-15T14:40:28.124Z",
+  "lastModified": "2026-12-17T10:30:18.175Z",
   "metadata": {
     "provenance": {
       "at": "2026-12-15T14:12:53.244Z",
@@ -270,6 +221,7 @@
         "alignItems": "start",
         "children": [
           {
+            "alt": "",
             "height": "100%",
             "id": "SXaHZAZem4",
             "name": "Steel table with square holes and scratches",
@@ -291,7 +243,6 @@
                     "fontSize": "$display",
                     "fontWeight": 600,
                     "id": "jbkYjV5clY",
-                    "letterSpacing": -1,
                     "lineHeight": 0.96,
                     "maxWidth": 760,
                     "name": "Headline",
@@ -299,6 +250,7 @@
                     "type": "text"
                   },
                   {
+                    "alt": "",
                     "height": "100%",
                     "id": "cC2z2vDzLI",
                     "name": "Chalk grain",
@@ -335,6 +287,11 @@
                 "children": [
                   {
                     "alignItems": "center",
+                    "at": {
+                      "mobile": {
+                        "padding": "$space-md"
+                      }
+                    },
                     "children": [
                       {
                         "children": [
@@ -356,6 +313,11 @@
                         "width": "fit-content"
                       },
                       {
+                        "at": {
+                          "mobile": {
+                            "width": "100%"
+                          }
+                        },
                         "color": "$text-primary",
                         "cornerRadius": "$radius-sm",
                         "fill": "$text-on-hot",
@@ -386,10 +348,16 @@
                     "wrap": true
                   },
                   {
+                    "alt": "",
+                    "at": {
+                      "tablet": {
+                        "hidden": true
+                      }
+                    },
                     "height": 132,
                     "id": "xA5sAR4eGe",
                     "maxWidth": 330,
-                    "name": "A smith's tongs gripping the end of the hot bar",
+                    "name": "Tongs",
                     "position": "absolute",
                     "src": "asset:40422f4518c6a715.webp",
                     "type": "image",
@@ -510,8 +478,9 @@
               {
                 "children": [
                   {
+                    "alt": "Tandem, a shared grocery list: the top is the finished red screen, the bottom is still its chalk drawing on steel, with a hot orange edge between them and a steel rule alongside",
                     "id": "0VrVby9bJ7",
-                    "name": "Tandem, a shared grocery list: the top is the finished red screen, the bottom is still its chalk drawing on steel, with a hot orange edge between them and a steel rule alongside",
+                    "name": "Tandem, half made",
                     "src": "asset:1780ce53b980eb3f.webp",
                     "type": "image",
                     "width": "100%"
@@ -581,6 +550,7 @@
         "alignItems": "center",
         "children": [
           {
+            "alt": "",
             "height": "100%",
             "id": "8ra3msVjVA",
             "name": "Steel table",
@@ -620,9 +590,10 @@
             "width": "100%"
           },
           {
+            "alt": "Drawing of eight landing pages laid out on the steel: six are the same cream page with a serif headline, two are different",
             "id": "IXsghS-FaZ",
             "maxWidth": 608,
-            "name": "Drawing of eight landing pages laid out on the steel: six are the same cream page with a serif headline, two are different",
+            "name": "Eight landing pages",
             "position": "relative",
             "src": "asset:1eff4329b6ad2067.webp",
             "type": "image",
@@ -647,6 +618,7 @@
       {
         "children": [
           {
+            "alt": "",
             "height": "100%",
             "id": "9oZKFWP-lt",
             "name": "Steel table",
@@ -672,9 +644,10 @@
               {
                 "children": [
                   {
+                    "alt": "Chalk lettering on bare steel: Who is it for? What must it do?",
                     "id": "9xQLv9-aWU",
                     "maxWidth": 320,
-                    "name": "Chalk lettering on bare steel: Who is it for? What must it do?",
+                    "name": "Step 1 picture",
                     "src": "asset:c0160fe81c6a2feb.webp",
                     "type": "image",
                     "width": "100%"
@@ -701,7 +674,6 @@
                     "gap": "$space-xs",
                     "id": "LXQY6FPhYk",
                     "layout": "horizontal",
-                    "minHeight": null,
                     "name": "Step 1 heading",
                     "padding": [
                       "$space-sm",
@@ -731,9 +703,10 @@
               {
                 "children": [
                   {
+                    "alt": "Six small chalk sketches, with the jute sack circled in orange",
                     "id": "r4rQFPFfXx",
                     "maxWidth": 320,
-                    "name": "Six small chalk sketches, with the jute sack circled in orange",
+                    "name": "Step 2 picture",
                     "src": "asset:3e03f828406b3b89.webp",
                     "type": "image",
                     "width": "100%"
@@ -760,7 +733,6 @@
                     "gap": "$space-xs",
                     "id": "h_qN932EdW",
                     "layout": "horizontal",
-                    "minHeight": null,
                     "name": "Step 2 heading",
                     "padding": [
                       "$space-sm",
@@ -790,9 +762,10 @@
               {
                 "children": [
                   {
+                    "alt": "The whole coffee label drawn in chalk",
                     "id": "Nsy8LPIHpn",
                     "maxWidth": 320,
-                    "name": "The whole coffee label drawn in chalk",
+                    "name": "Step 3 picture",
                     "src": "asset:15b9bab060b9d548.webp",
                     "type": "image",
                     "width": "100%"
@@ -819,7 +792,6 @@
                     "gap": "$space-xs",
                     "id": "Qh1PteSUaX",
                     "layout": "horizontal",
-                    "minHeight": null,
                     "name": "Step 3 heading",
                     "padding": [
                       "$space-sm",
@@ -849,9 +821,10 @@
               {
                 "children": [
                   {
+                    "alt": "The label half chalk and half finished, with a hot orange edge between",
                     "id": "42-fLsavlI",
                     "maxWidth": 320,
-                    "name": "The label half chalk and half finished, with a hot orange edge between",
+                    "name": "Step 4 picture",
                     "src": "asset:dae688bba4f0df77.webp",
                     "type": "image",
                     "width": "100%"
@@ -878,7 +851,6 @@
                     "gap": "$space-xs",
                     "id": "Hm0pRd0ZN-",
                     "layout": "horizontal",
-                    "minHeight": null,
                     "name": "Step 4 heading",
                     "padding": [
                       "$space-sm",
@@ -908,9 +880,10 @@
               {
                 "children": [
                   {
+                    "alt": "The finished label with an orange chalk tick",
                     "id": "2JwCOvK4LD",
                     "maxWidth": 320,
-                    "name": "The finished label with an orange chalk tick",
+                    "name": "Step 5 picture",
                     "src": "asset:17a71395dc03cd3b.webp",
                     "type": "image",
                     "width": "100%"
@@ -937,7 +910,6 @@
                     "gap": "$space-xs",
                     "id": "znMIIy4QvH",
                     "layout": "horizontal",
-                    "minHeight": null,
                     "name": "Step 5 heading",
                     "padding": [
                       "$space-sm",
@@ -971,11 +943,9 @@
             "layout": "grid",
             "name": "Steps",
             "position": "relative",
-            "responsive": null,
             "rowGap": 48,
             "type": "frame",
-            "width": "100%",
-            "wrap": null
+            "width": "100%"
           }
         ],
         "gap": "$space-3xl",
@@ -993,6 +963,7 @@
       {
         "children": [
           {
+            "alt": "",
             "height": "100%",
             "id": "dpunfaJeSl",
             "name": "Steel table",
@@ -1041,8 +1012,9 @@
           {
             "children": [
               {
+                "alt": "Cadence, a podcast editor: the left edge is still a chalk drawing, the rest is the finished dark green editor with lime waveforms",
                 "id": "HQVYASMOpP",
-                "name": "Cadence, a podcast editor: the left edge is still a chalk drawing, the rest is the finished dark green editor with lime waveforms",
+                "name": "Cadence",
                 "src": "asset:8fc141436f0b569a.webp",
                 "type": "image",
                 "width": "100%"
@@ -1086,8 +1058,9 @@
               {
                 "children": [
                   {
+                    "alt": "Marrow, a coffee shop's product page with a stencilled sack label: the left is finished, the right is still chalk",
                     "id": "fDFZ1GukA4",
-                    "name": "Marrow, a coffee shop's product page with a stencilled sack label: the left is finished, the right is still chalk",
+                    "name": "Marrow",
                     "src": "asset:d032dffe46c55c33.webp",
                     "type": "image",
                     "width": "100%"
@@ -1127,8 +1100,9 @@
               {
                 "children": [
                   {
+                    "alt": "Tandem's empty and loading states on two phones, each with its lower edge still in chalk",
                     "id": "mH8wc1Nl87",
-                    "name": "Tandem's empty and loading states on two phones, each with its lower edge still in chalk",
+                    "name": "Tandem states",
                     "src": "asset:28bacb732225ec78.webp",
                     "type": "image",
                     "width": "100%"
@@ -1246,6 +1220,7 @@
         "alignItems": "center",
         "children": [
           {
+            "alt": "",
             "height": "100%",
             "id": "4dbhk482Pf",
             "name": "Steel table",
@@ -1258,9 +1233,10 @@
             "y": 0
           },
           {
+            "alt": "framesmith's viewer reviewing this very page: a comment is pinned to the headline; the lower edge is still in chalk",
             "id": "JE5e-kRzj5",
             "maxWidth": 760,
-            "name": "framesmith's viewer reviewing this very page: a comment is pinned to the headline; the lower edge is still in chalk",
+            "name": "Viewer with a comment",
             "position": "relative",
             "src": "asset:b438192612aa22d3.webp",
             "type": "image",
@@ -1278,14 +1254,14 @@
               },
               {
                 "color": "$text-secondary",
-                "content": "Product people can say what's wrong while it is still a design. Sit down with the developer, or open your own copy of the repo with framesmith installed, and look at the screen in the browser.",
+                "content": "Product people can say what's wrong while it is still a design. The developer sends you one file, and you open it in your browser. There is nothing to install and no account to make.",
                 "fontSize": "$body",
                 "id": "Zo7ikTgr-A",
                 "type": "text"
               },
               {
                 "color": "$text-secondary",
-                "content": "Press Comment, click the part you mean and write what you'd change. The comment is saved with the design, and the agent fixes it and replies.",
+                "content": "Click the part you mean, write what you'd change and send your comments back. The agent gets each one on the part you clicked, and fixes it.",
                 "fontSize": "$body",
                 "id": "Y6loanXH4B",
                 "type": "text"
@@ -1319,6 +1295,7 @@
         "alignItems": "center",
         "children": [
           {
+            "alt": "",
             "height": "100%",
             "id": "XYbqUA5-hp",
             "name": "Steel table",
@@ -1343,9 +1320,10 @@
                 "width": "100%"
               },
               {
+                "alt": "Three files drawn in chalk: two code files and, between them in orange, home.json, the design",
                 "id": "2Rgu8wR7pk",
                 "maxWidth": 520,
-                "name": "Three files drawn in chalk: two code files and, between them in orange, home.json, the design",
+                "name": "Files in the repo",
                 "src": "asset:6ada686d0fb4a21b.webp",
                 "type": "image",
                 "width": "100%"
@@ -1363,6 +1341,7 @@
           {
             "children": [
               {
+                "alt": "",
                 "height": 9,
                 "id": "8EaeinaIuq",
                 "name": "Chalk line 1",
@@ -1396,6 +1375,7 @@
                 "width": "100%"
               },
               {
+                "alt": "",
                 "height": 9,
                 "id": "83FhAtusu7",
                 "name": "Chalk line 2",
@@ -1429,6 +1409,7 @@
                 "width": "100%"
               },
               {
+                "alt": "",
                 "height": 9,
                 "id": "-XSn7AhNY4",
                 "name": "Chalk line 3",
@@ -1491,6 +1472,7 @@
         "alignItems": "start",
         "children": [
           {
+            "alt": "",
             "height": "100%",
             "id": "ZjKO_NWXJN",
             "name": "Steel table",
@@ -1514,11 +1496,11 @@
                         "content": "Design the next screen first",
                         "fontSize": "$display",
                         "id": "UuwwQuTPO6",
-                        "letterSpacing": -1,
                         "name": "Install heading",
                         "type": "text"
                       },
                       {
+                        "alt": "",
                         "height": "100%",
                         "id": "4yT12YZpNo",
                         "name": "Chalk grain",
@@ -1540,6 +1522,11 @@
                   },
                   {
                     "alignItems": "center",
+                    "at": {
+                      "mobile": {
+                        "padding": "$space-md"
+                      }
+                    },
                     "children": [
                       {
                         "children": [
@@ -1561,6 +1548,11 @@
                         "width": "fit-content"
                       },
                       {
+                        "at": {
+                          "mobile": {
+                            "width": "100%"
+                          }
+                        },
                         "color": "$text-on-hot",
                         "cornerRadius": "$radius-sm",
                         "fill": "$text-primary",
@@ -1673,9 +1665,10 @@
                 "width": 580
               },
               {
+                "alt": "The next screen, a support dashboard, drawn in dark chalk and waiting to be made",
                 "id": "8AwUC4mxk2",
                 "maxWidth": "100%",
-                "name": "The next screen, a support dashboard, drawn in dark chalk and waiting to be made",
+                "name": "Next screen",
                 "src": "asset:2e1283ff948b79fb.webp",
                 "type": "image",
                 "width": 440
@@ -1683,7 +1676,6 @@
             ],
             "fill": "$accent",
             "gap": "$space-3xl",
-            "gridColumns": null,
             "id": "QdPUk6o8ix",
             "justifyContent": "space-between",
             "layout": "horizontal",
@@ -1702,6 +1694,11 @@
             "wrap": true
           },
           {
+            "at": {
+              "tablet": {
+                "hidden": true
+              }
+            },
             "fill": "$accent",
             "height": 84,
             "id": "EsxNG83caZ",
@@ -1713,10 +1710,16 @@
             "y": 340
           },
           {
+            "alt": "",
+            "at": {
+              "tablet": {
+                "hidden": true
+              }
+            },
             "height": 132,
             "id": "2Zq-U0cms1",
             "maxWidth": 330,
-            "name": "Tongs holding the hot plate",
+            "name": "Tongs",
             "position": "absolute",
             "src": "asset:40422f4518c6a715.webp",
             "type": "image",
@@ -1727,7 +1730,6 @@
         ],
         "fill": "$bg-deep",
         "gap": 0,
-        "gridColumns": null,
         "id": "bXaD0ICQfE",
         "justifyContent": "space-between",
         "layout": "vertical",

@@ -98,6 +98,18 @@ const { look, location } = Astro.props;
     display: none;
   }
 
+  /* Below this the button drops under the command, where it fills the bar. */
+  @media (max-width: 539px) {
+    .command {
+      padding: var(--pad-md);
+    }
+
+    button {
+      justify-content: center;
+      width: 100%;
+    }
+  }
+
   /* Without JavaScript the command is still text to select. */
   @media (scripting: none) {
     button {

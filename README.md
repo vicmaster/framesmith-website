@@ -4,11 +4,10 @@ The marketing site for [framesmith](https://github.com/vicmaster/framesmith), at
 
 ## Open the canvases
 
-1. Run `npx framesmith install` to add framesmith to your coding agent.
-2. Clone this repo and start your agent inside it.
-3. Ask: "Open the Home canvas in the framesmith viewer."
+1. Clone this repo and go into it.
+2. Run `npx -p framesmith framesmith-viewer`.
 
-The link it gives you opens the design in your browser. The canvas files are in [`.framesmith/site/`](.framesmith/site/).
+Open the address it prints to see the designs in your browser. The canvas files are in [`.framesmith/site/`](.framesmith/site/).
 
 ## Work on the site
 

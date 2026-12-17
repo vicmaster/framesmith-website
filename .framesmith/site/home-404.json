@@ -182,58 +182,9 @@
     }
   },
   "createdAt": "2026-12-15T14:40:00.326Z",
-  "fonts": [
-    {
-      "family": "Saira Condensed",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJROQgErUN8XuHNEtX81i9TmEkrvoutF2o-Srg.woff2",
-      "weight": "400"
-    },
-    {
-      "family": "Saira Condensed",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnUchQ962fhC61Hg.woff2",
-      "weight": "500"
-    },
-    {
-      "family": "Saira Condensed",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnfc9Q962fhC61Hg.woff2",
-      "weight": "600"
-    },
-    {
-      "family": "Saira Condensed",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnGc5Q962fhC61Hg.woff2",
-      "weight": "700"
-    },
-    {
-      "family": "Hanken Grotesk",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
-      "weight": "400"
-    },
-    {
-      "family": "Hanken Grotesk",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
-      "weight": "500"
-    },
-    {
-      "family": "Hanken Grotesk",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
-      "weight": "600"
-    },
-    {
-      "family": "Hanken Grotesk",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
-      "weight": "700"
-    }
-  ],
+  "fonts": [],
   "id": "Vz_CrZB-Be",
-  "lastModified": "2026-12-15T15:08:56.438Z",
+  "lastModified": "2026-12-17T10:29:42.065Z",
   "metadata": {
     "critique": {
       "at": "2026-12-15T15:08:56.438Z",
@@ -299,6 +250,7 @@
         "alignItems": "center",
         "children": [
           {
+            "alt": "",
             "height": "100%",
             "id": "7B6slNEWea",
             "name": "Steel table",
@@ -319,10 +271,10 @@
                     "fontSize": "$display",
                     "fontWeight": 600,
                     "id": "HylKaEKkHz",
-                    "letterSpacing": -1,
                     "type": "text"
                   },
                   {
+                    "alt": "",
                     "height": "100%",
                     "id": "wCHRI5SOIT",
                     "name": "Chalk grain",
@@ -364,10 +316,11 @@
                         "type": "button"
                       },
                       {
+                        "alt": "",
                         "height": 80,
                         "id": "8uDq4L03N-",
                         "maxWidth": 200,
-                        "name": "A smith's tongs gripping the orange button",
+                        "name": "Tongs",
                         "position": "absolute",
                         "src": "asset:40422f4518c6a715.webp",
                         "type": "image",
@@ -410,8 +363,9 @@
             "type": "frame"
           },
           {
+            "alt": "A chalk drawing of a page beside a steel rule, smeared where someone has wiped it off the steel",
             "id": "g1n1ir-HoZ",
-            "name": "A chalk drawing of a page beside a steel rule, smeared where someone has wiped it off the steel",
+            "name": "Wiped page",
             "position": "relative",
             "src": "asset:8fc2c499418e1f72.webp",
             "type": "image"

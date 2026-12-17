@@ -1,58 +1,9 @@
 {
   "components": {},
   "createdAt": "2026-12-15T14:18:17.078Z",
-  "fonts": [
-    {
-      "family": "Saira Condensed",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJROQgErUN8XuHNEtX81i9TmEkrvoutF2o-Srg.woff2",
-      "weight": "400"
-    },
-    {
-      "family": "Saira Condensed",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnUchQ962fhC61Hg.woff2",
-      "weight": "500"
-    },
-    {
-      "family": "Saira Condensed",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnfc9Q962fhC61Hg.woff2",
-      "weight": "600"
-    },
-    {
-      "family": "Saira Condensed",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/sairacondensed/v12/EJRLQgErUN8XuHNEtX81i9TmEkrnGc5Q962fhC61Hg.woff2",
-      "weight": "700"
-    },
-    {
-      "family": "Hanken Grotesk",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
-      "weight": "400"
-    },
-    {
-      "family": "Hanken Grotesk",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
-      "weight": "500"
-    },
-    {
-      "family": "Hanken Grotesk",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
-      "weight": "600"
-    },
-    {
-      "family": "Hanken Grotesk",
-      "style": "normal",
-      "url": "https://fonts.gstatic.com/s/hankengrotesk/v12/ieVn2YZDLWuGJpnzaiwFXS9tYtpd59CxCis4.woff2",
-      "weight": "700"
-    }
-  ],
+  "fonts": [],
   "id": "fERtYPBfCI",
-  "lastModified": "2026-12-15T15:09:09.374Z",
+  "lastModified": "2026-12-17T10:30:40.677Z",
   "metadata": {
     "critique": {
       "at": "2026-12-15T15:09:09.373Z",
@@ -123,9 +74,9 @@
           "pass": true
         }
       ],
-      "at": "2026-12-15T15:08:15.120Z",
+      "at": "2026-12-17T10:30:40.677Z",
       "chosen": 0,
-      "hash": "sha256r:829238fda3c7f728",
+      "hash": "sha256r:dc0968ee58ce6dfc",
       "seed": "691c13975a85196a"
     },
     "surface": {
@@ -138,6 +89,7 @@
     "alignItems": "start",
     "children": [
       {
+        "alt": "",
         "height": 630,
         "id": "bYp5prHTRz",
         "name": "Steel table",
@@ -154,10 +106,11 @@
             "alignItems": "center",
             "children": [
               {
+                "alt": "",
                 "height": 56,
                 "id": "BTWUPFZPt1",
                 "minWidth": 56,
-                "name": "framesmith mark",
+                "name": "Mark",
                 "src": "asset:02681d7517a5a7dd.svg",
                 "type": "image",
                 "width": 56
@@ -187,11 +140,11 @@
                 "content": "See the design before your agent writes the code.",
                 "fontSize": "$display",
                 "id": "jEbQeBcQ2w",
-                "letterSpacing": -1,
                 "name": "Share headline",
                 "type": "text"
               },
               {
+                "alt": "",
                 "height": 300,
                 "id": "60PxRPkRjo",
                 "name": "Chalk grain",
@@ -234,10 +187,11 @@
                 "width": 472
               },
               {
+                "alt": "",
                 "height": 132,
                 "id": "RN0ygQv2mb",
                 "maxWidth": 330,
-                "name": "A smith's tongs gripping the hot bar",
+                "name": "Tongs",
                 "position": "absolute",
                 "src": "asset:40422f4518c6a715.webp",
                 "type": "image",
@@ -267,8 +221,9 @@
         "width": 680
       },
       {
+        "alt": "Tandem's screen beside a steel rule, finished at the top and still a chalk drawing below a hot orange edge",
         "id": "a7zOaGzscY",
-        "name": "Tandem's screen beside a steel rule, finished at the top and still a chalk drawing below a hot orange edge",
+        "name": "Tandem, half made",
         "position": "relative",
         "src": "asset:1780ce53b980eb3f.webp",
         "type": "image",
