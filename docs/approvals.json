@@ -1,7 +1,7 @@
 [
-  { "canvas": "Home", "canvasId": "QYIZaMg9A8", "versionHash": "sha256r:d8e8bd74712a024f", "approvedBy": "Victor", "approvedOn": "2026-12-15" },
-  { "canvas": "Home · copied", "canvasId": "EMsuuILJTM", "versionHash": "sha256r:c8a83777394142d8", "approvedBy": "Victor", "approvedOn": "2026-12-15" },
-  { "canvas": "Home · copy-failed", "canvasId": "tefAMw3ya1", "versionHash": "sha256r:6075d3cb53316e8e", "approvedBy": "Victor", "approvedOn": "2026-12-15" },
-  { "canvas": "Home · 404", "canvasId": "Vz_CrZB-Be", "versionHash": "sha256r:65f71fd4ce9a62f6", "approvedBy": "Victor", "approvedOn": "2026-12-15" },
-  { "canvas": "Share image", "canvasId": "fERtYPBfCI", "versionHash": "sha256r:829238fda3c7f728", "approvedBy": "Victor", "approvedOn": "2026-12-15" }
+  { "canvas": "Home", "canvasId": "QYIZaMg9A8", "versionHash": "sha256r:dd5d99096a653a92", "approvedBy": "Victor", "approvedOn": "2026-12-17" },
+  { "canvas": "Home · copied", "canvasId": "EMsuuILJTM", "versionHash": "sha256r:22858834ed8ffe1f", "approvedBy": "Victor", "approvedOn": "2026-12-17" },
+  { "canvas": "Home · copy-failed", "canvasId": "tefAMw3ya1", "versionHash": "sha256r:3828642fff712226", "approvedBy": "Victor", "approvedOn": "2026-12-17" },
+  { "canvas": "Home · 404", "canvasId": "Vz_CrZB-Be", "versionHash": "sha256r:d6dff18674123e89", "approvedBy": "Victor", "approvedOn": "2026-12-17" },
+  { "canvas": "Share image", "canvasId": "fERtYPBfCI", "versionHash": "sha256r:dc0968ee58ce6dfc", "approvedBy": "Victor", "approvedOn": "2026-12-17" }
 ]
