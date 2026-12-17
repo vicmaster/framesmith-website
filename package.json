@@ -23,7 +23,7 @@
     "@astrojs/check": "^0.9.12",
     "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.66.0",
-    "framesmith": "2.9.0",
+    "framesmith": "2.10.0",
     "typescript": "^6.0.3",
     "wrangler": "^4.173.1"
   }

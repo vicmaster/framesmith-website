@@ -99,7 +99,7 @@ Top navigation: the framesmith mark and name, then How it works, Screens, For te
 #### 5. For your team
 
 - **Heading:** Review the screen, not the pull request
-- **Body:** Product people can say what's wrong while it is still a design. Sit down with the developer, or open your own copy of the repo with framesmith installed, and look at the screen in the browser. Press Comment, click the part you mean and write what you'd change. The comment is saved with the design, and the agent fixes it and replies.
+- **Body:** Product people can say what's wrong while it is still a design. The developer sends you one file, and you open it in your browser. There is nothing to install and no account to make. Click the part you mean, write what you'd change and send your comments back. The agent gets each one on the part you clicked, and fixes it.
 - **Picture:** the viewer with a comment pinned to a button.
 
 #### 6. Why trust it
@@ -135,7 +135,7 @@ GitHub · npm · Docs · Watch releases · Licence. Then: "No tracking cookies. 
 | What the quality gate checks | README.md, What you get; docs/REFERENCE.md, `canvas_evaluate` and `canvas_stress` |
 | Six of eight runs, cream paper and a serif headline | docs/GALLERY.md, the three directions (eight runs of one model across three briefs) |
 | About 200 words, unattended, and the three directions | docs/GALLERY.md, Built from a direction |
-| Comments pinned to an element, saved with the design, the agent replies | docs/VIEWER.md, Feedback panel |
+| One file to review, nothing to install, comments come back to the agent on the part you clicked | docs/VIEWER.md, Someone else's review; docs/REFERENCE.md, `share_review` / `import_feedback` (2.10.0) |
 | Designs as JSON in your repo | docs/REFERENCE.md, `canvas_bind` |
 | The client list | docs/INSTALL.md, What it sets up |
 | Node 22.12, config backup, only its own entry | docs/INSTALL.md |
@@ -249,7 +249,7 @@ All of these targets are judgement. They are reviewed after four weeks of real d
 | Where the canvases' values enter the code | A script reads the Site design system from `.framesmith/workspace.json` and writes CSS variables. | CLAUDE.md: the canvases are the source of truth. |
 | Which design is on the first screen | Tandem's home screen. It is what the first prompt asks for, the home screen of an app, and a phone screen stays readable at small sizes. | Evidence: Cadence and Marrow are 1440 px wide, and their text is too small to read at half the page's width. |
 | Tandem appears twice | Yes. The first screen shows its home screen; the proof section shows its empty and loading states beside it. | Follows from the row above. |
-| How product people reach a design | Beside the developer, or from their own copy of the repo. The page never promises a link to share: the viewer answers only on the machine it runs on. | Evidence: docs/VIEWER.md and docs/REFERENCE.md, `FRAMESMITH_VIEWER_URL`. |
+| How product people reach a design | In a review file the developer sends them, which opens in any browser (since framesmith 2.10.0). The page says file, not link: framesmith hosts nothing. | Evidence: docs/VIEWER.md, Someone else's review. |
 | When CI starts | With the first code PR. Before that there is nothing to build or test. | Evidence: the repo holds only documents and canvases. |
 | Public or private | Private until launch day, then public, as the last step before the domain is connected. | Victor. |
 | Author email in git history | Accepted. Commits carry the same author address that is already public in framesmith's own history. The no-email rule covers files, messages, PRs and comments. | Evidence: framesmith's public history. Removing it would mean rewriting history. |
@@ -271,7 +271,7 @@ All of these targets are judgement. They are reviewed after four weeks of real d
 
 **Hosting.** `wrangler.jsonc` describes a Worker with only static assets: `assets.directory` is `./dist` and `not_found_handling` is `404-page`. An empty `previews` block turns PR previews on. Cloudflare's Workers Builds is connected to this repo only. It runs `npm run build`, then `npx wrangler deploy` on master and `npx wrangler preview` on other branches. `public/_headers` holds the `noindex` rule for workers.dev and basic security headers. Caching is Cloudflare's default, which checks for a new version each time: a longer rule would also make browsers keep a 404 they get while a version is going live.
 
-**CI.** `.github/workflows/ci.yml`, with framesmith pinned to 2.9.0 for `verify` and `check-drift`.
+**CI.** `.github/workflows/ci.yml`, with framesmith pinned to 2.10.0 for `verify` and `check-drift`.
 
 **Measuring.** `npm run metrics` reads npm's daily counts and release dates, says whether the week was quiet, and prints the row for `docs/metrics.md`. Visits and clicks are read from Umami's dashboard by hand, because its free plan has no API. A row covers Monday to Sunday.
 
@@ -315,7 +315,7 @@ The links from the framesmith repo to the site (its `homepage` fields, `server.j
 - **The page looks like every other developer-tool page.** It would disprove its own headline. The direction comes from a roll, its review must pass on evidence, and Victor approves the canvas before any code.
 - **The code drifts from the design.** The tokens are generated, CI compares the page's structure with its canvas, and an unapproved canvas change fails the hash check. The drift check doesn't compare styling, so each page PR also shows the canvas and the built page side by side.
 - **A claim goes stale when framesmith changes.** The claims table names the source of each one. It is checked again in the launch audit and whenever the copy changes.
-- **The team section promises too much.** The viewer runs on one machine and can't be shared by link, and the copy says so by describing the two ways that work. If that stops product people, the fix belongs in framesmith.
+- **The team section promises too much.** It describes a file to open, not a link, because framesmith hosts nothing. Comments come back as a second file, which the developer hands to the agent.
 - **Blocked analytics undercount copies.** Developers block trackers more than most people. A blocked script hides the visit and the copy together, so the rate still means something. npm downloads are the second measure and don't depend on the script.
 - **Phone visits pull the copy rate down.** Nobody installs an MCP server on a phone. Before redesigning a first screen under 2%, look at the rate for computers alone in Umami.
 - **There are no quiet weeks.** framesmith shipped three versions in the week of 2026-12-07. The verdict waits for two quiet weeks, and the copy rate doesn't depend on releases.

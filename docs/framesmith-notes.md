@@ -1,6 +1,16 @@
 # Notes on framesmith, from designing this site
 
-Found with framesmith 2.9.0 while designing the canvases in `.framesmith/site/`. Each one says what happened, how to see it again, and what we did here instead. They get fixed in the framesmith repo.
+Found with framesmith 2.9.0 while designing the canvases in `.framesmith/site/`. Each one says what happened, how to see it again, and what we did here instead.
+
+**framesmith 2.10.0 fixes all of them except number 8,** which waits for a second case. The site moved to it on 2026-12-17. What changed here:
+
+- The canvases no longer register their fonts by hand (1) or set tracking their type role already sets (5).
+- Each picture's description is in `alt`, not in its node name (10).
+- On phones the copy button fills the bar, and the canvases hide the tongs on small screens as the site does (11).
+- The team section describes the review file (13).
+- The drift test takes the report as it is (18), and the README opens the viewer straight from a clone (17).
+
+The rest needed no change. The colours set by hand (2), the grid (3) and the separate numerals (4) are part of the approved design. `asset:` is how framesmith stores pictures anyway (9), and the headings break where the design wants them to (14).
 
 ## Wrong
 
